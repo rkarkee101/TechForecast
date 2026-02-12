@@ -1,0 +1,28 @@
+{
+  "tech": "ai_inference",
+  "headline": {
+    "P(parity by end)": "0.98",
+    "Parity year (median [p05, p95])": "2026 [2026, 2028]",
+    "P(reach S* by end)": "1.00",
+    "Success year (median [p05, p95])": "2026 [2026, 2026]",
+    "Target year for thresholds": "2026"
+  },
+  "requirements": {
+    "throughput_tokens_per_s_min": 127.06933525772892,
+    "hw_cost_per_device_max": 2863023.5906648748
+  },
+  "parity_stats": {
+    "p_parity_by_end": 0.98,
+    "parity_year_p50": 2026.0,
+    "parity_year_p05": 2026.0,
+    "parity_year_p95": 2028.0,
+    "parity_year_mean": 2026.2687074829932
+  },
+  "success_stats": {
+    "p_success_by_end": 1.0,
+    "success_year_p50": 2026.0,
+    "success_year_p05": 2026.0,
+    "success_year_p95": 2026.0,
+    "success_year_mean": 2026.0
+  }
+}

@@ -1,0 +1,25 @@
+# Quantum fault-tolerant task config overrides (template)
+# Copy to: data/quantum_ft/config_override.yaml
+
+beta: 0.8
+S_star: 0.05
+horizon_years: 15
+start_year: 2026
+inertia: 0.80
+pre_maturity_share_cap: 0.0
+discount_rate: 0.12
+
+params:
+  uptime: 0.60
+
+  # Task definition (illustrative)
+  Q_L: 200.0
+  G_L: 1.0e9
+  epsilon: 0.01
+
+  # Code constants (illustrative)
+  p_th: 1.0e-2
+  A: 0.1
+  kappa: 2.0
+  alpha: 1.0
+  newtech_extra_penalty_per_instance: 0.0

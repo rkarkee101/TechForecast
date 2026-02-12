@@ -1,0 +1,48 @@
+{
+  "tech": "ai_inference",
+  "name": "AI Accelerators (Inference)",
+  "segment": "Hyperscaler inference serving",
+  "config": {
+    "beta": 0.3,
+    "S_star": 0.25,
+    "horizon_years": 10,
+    "start_year": 2026,
+    "inertia": 0.7,
+    "pre_maturity_share_cap": 0.02,
+    "discount_rate": 0.1,
+    "params": {
+      "amort_life_years": 3.0,
+      "utilization": 0.55,
+      "electricity_price_per_kWh": 0.12,
+      "PUE": 1.25,
+      "ops_cost_per_device_year": 2500.0,
+      "porting_cost_per_device": 1500.0,
+      "porting_amort_years": 2.0,
+      "newtech_extra_penalty_per_million_tokens": 0.0
+    }
+  },
+  "data_summary": {
+    "incumbent": {
+      "years_min": 2018,
+      "years_max": 2026,
+      "metrics": [
+        "hw_cost_per_device",
+        "power_kW",
+        "throughput_tokens_per_s"
+      ]
+    },
+    "newtech": {
+      "years_min": 2020,
+      "years_max": 2026,
+      "metrics": [
+        "hw_cost_per_device",
+        "power_kW",
+        "throughput_tokens_per_s"
+      ]
+    }
+  },
+  "Q0": {
+    "incumbent": 3000000.0,
+    "newtech": 200000.0
+  }
+}

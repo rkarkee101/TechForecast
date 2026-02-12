@@ -1,0 +1,23 @@
+# Electrolyzer (green H2 for ammonia) config overrides (template)
+# Copy to: data/electrolyzer_ammonia/config_override.yaml
+
+beta: 1.5
+S_star: 0.10
+horizon_years: 20
+start_year: 2026
+inertia: 0.60
+pre_maturity_share_cap: 0.01
+discount_rate: 0.08
+
+params:
+  plant_life_years: 20.0
+  utilization: 0.55
+  electricity_price_per_kWh: 0.05
+  fom_per_kW_yr: 25.0
+  stack_replacement_fraction: 0.35
+  var_cost_per_kg: 0.02
+
+  # Qualification + penalty
+  qualified_stack_life_hours: 60000.0
+  penalty_per_missing_hour: 2.0e-7
+  newtech_extra_penalty_per_kg: 0.0

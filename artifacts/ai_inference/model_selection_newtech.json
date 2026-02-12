@@ -1,0 +1,222 @@
+{
+  "hw_cost_per_device": {
+    "metric": "hw_cost_per_device",
+    "candidates": [
+      "two_factor_learning",
+      "learning_curve",
+      "log_linear",
+      "linear"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "two_factor_learning": {
+        "status": "ok",
+        "cv_mean_nll": 161.05702305000852,
+        "cv_n_splits": 2,
+        "aicc": 790.899896641458,
+        "fit_model_type": "two_factor_learning",
+        "prior_meta": {
+          "analogue_class": "ai_accelerator_cost",
+          "metric": "hw_cost_per_device",
+          "requested_model_type": "two_factor_learning",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "Edge_ASIC",
+            "GPU_datacenter",
+            "TPU_like"
+          ],
+          "status": "ok",
+          "coef_dim": 3
+        },
+        "selected_score": 161.05702305000852
+      },
+      "learning_curve": {
+        "status": "ok",
+        "cv_mean_nll": 7.126503118808672,
+        "cv_n_splits": 2,
+        "aicc": 115.96869220612373,
+        "fit_model_type": "learning_curve",
+        "prior_meta": {
+          "analogue_class": "ai_accelerator_cost",
+          "metric": "hw_cost_per_device",
+          "requested_model_type": "learning_curve",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "Edge_ASIC",
+            "GPU_datacenter",
+            "TPU_like"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 7.126503118808672
+      },
+      "log_linear": {
+        "status": "ok",
+        "cv_mean_nll": 8.570501084800764,
+        "cv_n_splits": 2,
+        "aicc": 132.23623344759017,
+        "fit_model_type": "log_linear",
+        "prior_meta": {
+          "analogue_class": "ai_accelerator_cost",
+          "metric": "hw_cost_per_device",
+          "requested_model_type": "log_linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "Edge_ASIC",
+            "GPU_datacenter",
+            "TPU_like"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 8.570501084800764
+      },
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": 8.596549551682639,
+        "cv_n_splits": 2,
+        "aicc": 140.03974171907862,
+        "fit_model_type": "linear",
+        "prior_meta": {
+          "analogue_class": "ai_accelerator_cost",
+          "metric": "hw_cost_per_device",
+          "requested_model_type": "linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "Edge_ASIC",
+            "GPU_datacenter",
+            "TPU_like"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 8.596549551682639
+      }
+    },
+    "selected": {
+      "candidate": "learning_curve",
+      "selected_score": 7.126503118808672,
+      "fit_model_type": "learning_curve"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "learning_curve": 0.9999955249317866,
+        "log_linear": 1.8953676888332701e-06,
+        "linear": 1.8313529830788094e-06,
+        "two_factor_learning": 7.48347541541827e-07
+      }
+    }
+  },
+  "throughput_tokens_per_s": {
+    "metric": "throughput_tokens_per_s",
+    "candidates": [
+      "log_linear",
+      "linear",
+      "constant"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "log_linear": {
+        "status": "ok",
+        "cv_mean_nll": 8.534726336401643,
+        "cv_n_splits": 2,
+        "aicc": 124.4275960444869,
+        "fit_model_type": "log_linear",
+        "selected_score": 8.534726336401643
+      },
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": 16.853386438597063,
+        "cv_n_splits": 2,
+        "aicc": 136.54726492045944,
+        "fit_model_type": "linear",
+        "selected_score": 16.853386438597063
+      },
+      "constant": {
+        "status": "ok",
+        "cv_mean_nll": 13.252284541043226,
+        "cv_n_splits": 2,
+        "aicc": 146.9412244616872,
+        "fit_model_type": "constant",
+        "selected_score": 13.252284541043226
+      }
+    },
+    "selected": {
+      "candidate": "log_linear",
+      "selected_score": 8.534726336401643,
+      "fit_model_type": "log_linear"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "log_linear": 0.9999965977228048,
+        "constant": 1.6810876425393422e-06,
+        "linear": 1.7211895526250806e-06
+      }
+    }
+  },
+  "power_kW": {
+    "metric": "power_kW",
+    "candidates": [
+      "linear",
+      "constant"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": -2.1569277146454935,
+        "cv_n_splits": 2,
+        "aicc": -13.005560670182565,
+        "fit_model_type": "linear",
+        "selected_score": -2.1569277146454935
+      },
+      "constant": {
+        "status": "ok",
+        "cv_mean_nll": 1.115938422096961,
+        "cv_n_splits": 2,
+        "aicc": 6.964565244694183,
+        "fit_model_type": "constant",
+        "selected_score": 1.115938422096961
+      }
+    },
+    "selected": {
+      "candidate": "linear",
+      "selected_score": -2.1569277146454935,
+      "fit_model_type": "linear"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "linear": 0.9999950386088663,
+        "constant": 4.9613911337517845e-06
+      }
+    }
+  }
+}

@@ -1,0 +1,542 @@
+{
+  "hw_cost_per_device": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "hw_cost_per_device",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "learning_curve",
+          "weight": 0.9999979435125507,
+          "fit": {
+            "model_type": "learning_curve",
+            "params_mean": [
+              11.621647578684243,
+              -0.19473860772553453
+            ],
+            "params_cov": [
+              [
+                0.04456119328340343,
+                -0.0031856701751066772
+              ],
+              [
+                -0.0031856701751066816,
+                0.00022907195490421198
+              ]
+            ],
+            "sigma": 0.048249654414028766,
+            "meta": {
+              "value_col": "value",
+              "cum_col": "cum_output",
+              "name": "hw_cost_per_device"
+            }
+          }
+        },
+        {
+          "candidate": "linear",
+          "weight": 5.266748907480955e-07,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              1037328.4086469691,
+              -509.26557025172895
+            ],
+            "params_cov": [
+              [
+                53967504929.62696,
+                -26690117.17633212
+              ],
+              [
+                -26690117.176336262,
+                13199.867639308564
+              ]
+            ],
+            "sigma": 1033.646995695893,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "hw_cost_per_device"
+            }
+          }
+        },
+        {
+          "candidate": "log_linear",
+          "weight": 5.908968563903107e-07,
+          "fit": {
+            "model_type": "log_linear",
+            "params_mean": [
+              157.22359967549195,
+              -0.0733486977340144
+            ],
+            "params_cov": [
+              [
+                611.0605923363744,
+                -0.3022055370647509
+              ],
+              [
+                -0.3022055370647211,
+                0.00014945874711128456
+              ]
+            ],
+            "sigma": 0.09934808256105188,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": true,
+              "name": "hw_cost_per_device"
+            }
+          }
+        },
+        {
+          "candidate": "two_factor_learning",
+          "weight": 9.389157021165788e-07,
+          "fit": {
+            "model_type": "two_factor_learning",
+            "params_mean": [
+              0.6954090432359309,
+              0.5898042344210566,
+              -0.2809885096109638
+            ],
+            "params_cov": [
+              [
+                0.014231227624647859,
+                -0.001021693873078779,
+                0.0003617169411857597
+              ],
+              [
+                -0.0010216938730787787,
+                7.46846026149577e-05,
+                -2.6442751010923133e-05
+              ],
+              [
+                0.0003617169411857629,
+                -2.644275101092337e-05,
+                4.8092113003494826e-05
+              ]
+            ],
+            "sigma": 0.048249654414028766,
+            "meta": {
+              "value_col": "value",
+              "cum_col": "cum_output",
+              "time_col": "year",
+              "t0": 2022.0,
+              "name": "hw_cost_per_device"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "hw_cost_per_device",
+        "candidates": [
+          "two_factor_learning",
+          "learning_curve",
+          "log_linear",
+          "linear"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "two_factor_learning": {
+            "status": "ok",
+            "cv_mean_nll": 82.2401154971368,
+            "cv_n_splits": 4,
+            "aicc": 603.6695519943951,
+            "fit_model_type": "two_factor_learning",
+            "prior_meta": {
+              "analogue_class": "ai_accelerator_cost",
+              "metric": "hw_cost_per_device",
+              "requested_model_type": "two_factor_learning",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "Edge_ASIC",
+                "GPU_datacenter",
+                "TPU_like"
+              ],
+              "status": "ok",
+              "coef_dim": 3
+            },
+            "selected_score": 82.2401154971368
+          },
+          "learning_curve": {
+            "status": "ok",
+            "cv_mean_nll": 6.662943952761885,
+            "cv_n_splits": 4,
+            "aicc": 133.31308372746528,
+            "fit_model_type": "learning_curve",
+            "prior_meta": {
+              "analogue_class": "ai_accelerator_cost",
+              "metric": "hw_cost_per_device",
+              "requested_model_type": "learning_curve",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "Edge_ASIC",
+                "GPU_datacenter",
+                "TPU_like"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 6.662943952761885
+          },
+          "log_linear": {
+            "status": "ok",
+            "cv_mean_nll": 8.31937334731689,
+            "cv_n_splits": 4,
+            "aicc": 153.23256908350112,
+            "fit_model_type": "log_linear",
+            "prior_meta": {
+              "analogue_class": "ai_accelerator_cost",
+              "metric": "hw_cost_per_device",
+              "requested_model_type": "log_linear",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "Edge_ASIC",
+                "GPU_datacenter",
+                "TPU_like"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 8.31937334731689
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": 7.959062999079464,
+            "cv_n_splits": 4,
+            "aicc": 159.5891707783835,
+            "fit_model_type": "linear",
+            "prior_meta": {
+              "analogue_class": "ai_accelerator_cost",
+              "metric": "hw_cost_per_device",
+              "requested_model_type": "linear",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "Edge_ASIC",
+                "GPU_datacenter",
+                "TPU_like"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 7.959062999079464
+          }
+        },
+        "selected": {
+          "candidate": "learning_curve",
+          "selected_score": 6.662943952761885,
+          "fit_model_type": "learning_curve"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "learning_curve": 0.9999979435125507,
+            "linear": 5.266748907480955e-07,
+            "log_linear": 5.908968563903107e-07,
+            "two_factor_learning": 9.389157021165788e-07
+          }
+        }
+      },
+      "auto_selected_from": [
+        "two_factor_learning",
+        "learning_curve",
+        "log_linear",
+        "linear"
+      ],
+      "auto_selected_candidate": "learning_curve",
+      "prior_source": "none"
+    }
+  },
+  "throughput_tokens_per_s": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "throughput_tokens_per_s",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "log_linear",
+          "weight": 0.9999983133579806,
+          "fit": {
+            "model_type": "log_linear",
+            "params_mean": [
+              -557.726946638725,
+              0.28000008260366926
+            ],
+            "params_cov": [
+              [
+                2003.3610263010755,
+                -0.990780296554632
+              ],
+              [
+                -0.9907802965546146,
+                0.0004900001466637725
+              ]
+            ],
+            "sigma": 0.17146428199482244,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": true,
+              "name": "throughput_tokens_per_s"
+            }
+          }
+        },
+        {
+          "candidate": "constant",
+          "weight": 8.119668958597205e-07,
+          "fit": {
+            "model_type": "constant",
+            "params_mean": [
+              5894.739630545617
+            ],
+            "params_cov": [
+              [
+                18408247.823956028
+              ]
+            ],
+            "sigma": 4290.48340213035,
+            "meta": {
+              "name": "throughput_tokens_per_s"
+            }
+          }
+        },
+        {
+          "candidate": "linear",
+          "weight": 8.746751235069498e-07,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              -3020560.790788388,
+              1496.7633681585708
+            ],
+            "params_cov": [
+              [
+                125069187281.35936,
+                -61854096.609469175
+              ],
+              [
+                -61854096.60946809,
+                30590.55223018742
+              ]
+            ],
+            "sigma": 1354.7813788360481,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "throughput_tokens_per_s"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "throughput_tokens_per_s",
+        "candidates": [
+          "log_linear",
+          "linear",
+          "constant"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "log_linear": {
+            "status": "ok",
+            "cv_mean_nll": 7.968984384040715,
+            "cv_n_splits": 4,
+            "aicc": 147.39801512358596,
+            "fit_model_type": "log_linear",
+            "selected_score": 7.968984384040715
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": 14.289459646486508,
+            "cv_n_splits": 4,
+            "aicc": 164.14601037043641,
+            "fit_model_type": "linear",
+            "selected_score": 14.289459646486508
+          },
+          "constant": {
+            "status": "ok",
+            "cv_mean_nll": 12.320520921374017,
+            "cv_n_splits": 4,
+            "aicc": 181.09567795870325,
+            "fit_model_type": "constant",
+            "selected_score": 12.320520921374017
+          }
+        },
+        "selected": {
+          "candidate": "log_linear",
+          "selected_score": 7.968984384040715,
+          "fit_model_type": "log_linear"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "log_linear": 0.9999983133579806,
+            "constant": 8.119668958597205e-07,
+            "linear": 8.746751235069498e-07
+          }
+        }
+      },
+      "auto_selected_from": [
+        "log_linear",
+        "linear",
+        "constant"
+      ],
+      "auto_selected_candidate": "log_linear",
+      "prior_source": "none"
+    }
+  },
+  "power_kW": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "power_kW",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "linear",
+          "weight": 0.999997533160887,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              -301.9000903779621,
+              0.1500000446971163
+            ],
+            "params_cov": [
+              [
+                574.9441720889566,
+                -0.2843438351081533
+              ],
+              [
+                -0.2843438351081483,
+                0.00014062504209100615
+              ]
+            ],
+            "sigma": 0.09185586535436917,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "power_kW"
+            }
+          }
+        },
+        {
+          "candidate": "constant",
+          "weight": 2.466839112885818e-06,
+          "fit": {
+            "model_type": "constant",
+            "params_mean": [
+              1.4
+            ],
+            "params_cov": [
+              [
+                0.16874999999999998
+              ]
+            ],
+            "sigma": 0.41079191812887456,
+            "meta": {
+              "name": "power_kW"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "power_kW",
+        "candidates": [
+          "linear",
+          "constant"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": -1.7883903121222398,
+            "cv_n_splits": 4,
+            "aicc": -15.634729407353081,
+            "fit_model_type": "linear",
+            "selected_score": -1.7883903121222398
+          },
+          "constant": {
+            "status": "ok",
+            "cv_mean_nll": 1.447422253208311,
+            "cv_n_splits": 4,
+            "aicc": 14.526861054618628,
+            "fit_model_type": "constant",
+            "selected_score": 1.447422253208311
+          }
+        },
+        "selected": {
+          "candidate": "linear",
+          "selected_score": -1.7883903121222398,
+          "fit_model_type": "linear"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "linear": 0.999997533160887,
+            "constant": 2.466839112885818e-06
+          }
+        }
+      },
+      "auto_selected_from": [
+        "linear",
+        "constant"
+      ],
+      "auto_selected_candidate": "linear",
+      "prior_source": "none"
+    }
+  }
+}

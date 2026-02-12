@@ -1,0 +1,222 @@
+{
+  "hw_cost_per_device": {
+    "metric": "hw_cost_per_device",
+    "candidates": [
+      "two_factor_learning",
+      "learning_curve",
+      "log_linear",
+      "linear"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "two_factor_learning": {
+        "status": "ok",
+        "cv_mean_nll": 82.2401154971368,
+        "cv_n_splits": 4,
+        "aicc": 603.6695519943951,
+        "fit_model_type": "two_factor_learning",
+        "prior_meta": {
+          "analogue_class": "ai_accelerator_cost",
+          "metric": "hw_cost_per_device",
+          "requested_model_type": "two_factor_learning",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "Edge_ASIC",
+            "GPU_datacenter",
+            "TPU_like"
+          ],
+          "status": "ok",
+          "coef_dim": 3
+        },
+        "selected_score": 82.2401154971368
+      },
+      "learning_curve": {
+        "status": "ok",
+        "cv_mean_nll": 6.662943952761885,
+        "cv_n_splits": 4,
+        "aicc": 133.31308372746528,
+        "fit_model_type": "learning_curve",
+        "prior_meta": {
+          "analogue_class": "ai_accelerator_cost",
+          "metric": "hw_cost_per_device",
+          "requested_model_type": "learning_curve",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "Edge_ASIC",
+            "GPU_datacenter",
+            "TPU_like"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 6.662943952761885
+      },
+      "log_linear": {
+        "status": "ok",
+        "cv_mean_nll": 8.31937334731689,
+        "cv_n_splits": 4,
+        "aicc": 153.23256908350112,
+        "fit_model_type": "log_linear",
+        "prior_meta": {
+          "analogue_class": "ai_accelerator_cost",
+          "metric": "hw_cost_per_device",
+          "requested_model_type": "log_linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "Edge_ASIC",
+            "GPU_datacenter",
+            "TPU_like"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 8.31937334731689
+      },
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": 7.959062999079464,
+        "cv_n_splits": 4,
+        "aicc": 159.5891707783835,
+        "fit_model_type": "linear",
+        "prior_meta": {
+          "analogue_class": "ai_accelerator_cost",
+          "metric": "hw_cost_per_device",
+          "requested_model_type": "linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "Edge_ASIC",
+            "GPU_datacenter",
+            "TPU_like"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 7.959062999079464
+      }
+    },
+    "selected": {
+      "candidate": "learning_curve",
+      "selected_score": 6.662943952761885,
+      "fit_model_type": "learning_curve"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "learning_curve": 0.9999979435125507,
+        "linear": 5.266748907480955e-07,
+        "log_linear": 5.908968563903107e-07,
+        "two_factor_learning": 9.389157021165788e-07
+      }
+    }
+  },
+  "throughput_tokens_per_s": {
+    "metric": "throughput_tokens_per_s",
+    "candidates": [
+      "log_linear",
+      "linear",
+      "constant"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "log_linear": {
+        "status": "ok",
+        "cv_mean_nll": 7.968984384040715,
+        "cv_n_splits": 4,
+        "aicc": 147.39801512358596,
+        "fit_model_type": "log_linear",
+        "selected_score": 7.968984384040715
+      },
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": 14.289459646486508,
+        "cv_n_splits": 4,
+        "aicc": 164.14601037043641,
+        "fit_model_type": "linear",
+        "selected_score": 14.289459646486508
+      },
+      "constant": {
+        "status": "ok",
+        "cv_mean_nll": 12.320520921374017,
+        "cv_n_splits": 4,
+        "aicc": 181.09567795870325,
+        "fit_model_type": "constant",
+        "selected_score": 12.320520921374017
+      }
+    },
+    "selected": {
+      "candidate": "log_linear",
+      "selected_score": 7.968984384040715,
+      "fit_model_type": "log_linear"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "log_linear": 0.9999983133579806,
+        "constant": 8.119668958597205e-07,
+        "linear": 8.746751235069498e-07
+      }
+    }
+  },
+  "power_kW": {
+    "metric": "power_kW",
+    "candidates": [
+      "linear",
+      "constant"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": -1.7883903121222398,
+        "cv_n_splits": 4,
+        "aicc": -15.634729407353081,
+        "fit_model_type": "linear",
+        "selected_score": -1.7883903121222398
+      },
+      "constant": {
+        "status": "ok",
+        "cv_mean_nll": 1.447422253208311,
+        "cv_n_splits": 4,
+        "aicc": 14.526861054618628,
+        "fit_model_type": "constant",
+        "selected_score": 1.447422253208311
+      }
+    },
+    "selected": {
+      "candidate": "linear",
+      "selected_score": -1.7883903121222398,
+      "fit_model_type": "linear"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "linear": 0.999997533160887,
+        "constant": 2.466839112885818e-06
+      }
+    }
+  }
+}

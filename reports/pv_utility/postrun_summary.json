@@ -1,0 +1,28 @@
+{
+  "tech": "pv_utility",
+  "headline": {
+    "P(parity by end)": "0.01",
+    "Parity year (median [p05, p95])": "2042 [2040, 2045]",
+    "P(reach S* by end)": "0.01",
+    "Success year (median [p05, p95])": "2042 [2040, 2045]",
+    "Target year for thresholds": "2042"
+  },
+  "requirements": {
+    "module_price_per_W_max": 0.3059512906151779,
+    "capex_per_kWac_max": 1022.259793949427
+  },
+  "parity_stats": {
+    "p_parity_by_end": 0.0105,
+    "parity_year_p50": 2042.0,
+    "parity_year_p05": 2040.0,
+    "parity_year_p95": 2045.0,
+    "parity_year_mean": 2042.2380952380952
+  },
+  "success_stats": {
+    "p_success_by_end": 0.0105,
+    "success_year_p50": 2042.0,
+    "success_year_p05": 2040.0,
+    "success_year_p95": 2045.0,
+    "success_year_mean": 2042.1904761904761
+  }
+}

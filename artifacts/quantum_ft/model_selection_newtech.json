@@ -1,0 +1,330 @@
+{
+  "p_phys": {
+    "metric": "p_phys",
+    "candidates": [
+      "log_linear",
+      "linear",
+      "constant"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "log_linear": {
+        "status": "ok",
+        "cv_mean_nll": -6.900269557855557,
+        "cv_n_splits": 4,
+        "aicc": -111.85766486530217,
+        "fit_model_type": "log_linear",
+        "prior_meta": {
+          "analogue_class": "quantum_platform_progress",
+          "metric": "p_phys",
+          "requested_model_type": "log_linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "neutral_atom",
+            "superconducting",
+            "trapped_ion"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": -6.900269557855557
+      },
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": -5.82658106127924,
+        "cv_n_splits": 4,
+        "aicc": -96.19055216106331,
+        "fit_model_type": "linear",
+        "prior_meta": {
+          "analogue_class": "quantum_platform_progress",
+          "metric": "p_phys",
+          "requested_model_type": "linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "neutral_atom",
+            "superconducting",
+            "trapped_ion"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": -5.82658106127924
+      },
+      "constant": {
+        "status": "ok",
+        "cv_mean_nll": -4.3569786202534715,
+        "cv_n_splits": 4,
+        "aicc": -82.13906466221285,
+        "fit_model_type": "constant",
+        "selected_score": -4.3569786202534715
+      }
+    },
+    "selected": {
+      "candidate": "log_linear",
+      "selected_score": -6.900269557855557,
+      "fit_model_type": "log_linear"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "log_linear": 0.999997252957028,
+        "linear": 1.0115684871505698e-06,
+        "constant": 1.7354744846825535e-06
+      }
+    }
+  },
+  "tau_phys_s": {
+    "metric": "tau_phys_s",
+    "candidates": [
+      "log_linear",
+      "linear",
+      "constant"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "log_linear": {
+        "status": "ok",
+        "cv_mean_nll": -16.397867058557214,
+        "cv_n_splits": 4,
+        "aicc": -279.3027835368828,
+        "fit_model_type": "log_linear",
+        "prior_meta": {
+          "analogue_class": "quantum_platform_progress",
+          "metric": "tau_phys_s",
+          "requested_model_type": "log_linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "neutral_atom",
+            "superconducting",
+            "trapped_ion"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": -16.397867058557214
+      },
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": -5.980765189395006,
+        "cv_n_splits": 4,
+        "aicc": 7999950.917331538,
+        "fit_model_type": "linear",
+        "prior_meta": {
+          "analogue_class": "quantum_platform_progress",
+          "metric": "tau_phys_s",
+          "requested_model_type": "linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "neutral_atom",
+            "superconducting",
+            "trapped_ion"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": -5.980765189395006
+      },
+      "constant": {
+        "status": "ok",
+        "cv_mean_nll": -13.444346258489897,
+        "cv_n_splits": 4,
+        "aicc": -249.39961898998527,
+        "fit_model_type": "constant",
+        "selected_score": -13.444346258489897
+      }
+    },
+    "selected": {
+      "candidate": "log_linear",
+      "selected_score": -16.397867058557214,
+      "fit_model_type": "log_linear"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "log_linear": 0.9999984063152599,
+        "constant": 6.498149983855653e-07,
+        "linear": 9.438697417130292e-07
+      }
+    }
+  },
+  "N_phys": {
+    "metric": "N_phys",
+    "candidates": [
+      "log_linear",
+      "linear",
+      "constant"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "log_linear": {
+        "status": "ok",
+        "cv_mean_nll": 25.44312625265424,
+        "cv_n_splits": 4,
+        "aicc": 169.6143677305102,
+        "fit_model_type": "log_linear",
+        "prior_meta": {
+          "analogue_class": "quantum_platform_progress",
+          "metric": "N_phys",
+          "requested_model_type": "log_linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "neutral_atom",
+            "superconducting",
+            "trapped_ion"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 25.44312625265424
+      },
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": 15.724595487314982,
+        "cv_n_splits": 4,
+        "aicc": 4000101.0142920255,
+        "fit_model_type": "linear",
+        "prior_meta": {
+          "analogue_class": "quantum_platform_progress",
+          "metric": "N_phys",
+          "requested_model_type": "linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "neutral_atom",
+            "superconducting",
+            "trapped_ion"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 15.724595487314982
+      },
+      "constant": {
+        "status": "ok",
+        "cv_mean_nll": 11.661289166353269,
+        "cv_n_splits": 4,
+        "aicc": 136.57009213379686,
+        "fit_model_type": "constant",
+        "selected_score": 11.661289166353269
+      }
+    },
+    "selected": {
+      "candidate": "constant",
+      "selected_score": 11.661289166353269,
+      "fit_model_type": "constant"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "constant": 0.9999983048126184,
+        "linear": 7.889573672827625e-07,
+        "log_linear": 9.062300142063527e-07
+      }
+    }
+  },
+  "annual_cost_usd": {
+    "metric": "annual_cost_usd",
+    "candidates": [
+      "log_linear",
+      "linear",
+      "constant"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "log_linear": {
+        "status": "ok",
+        "cv_mean_nll": 13.176168616687036,
+        "cv_n_splits": 4,
+        "aicc": 245.3425927555112,
+        "fit_model_type": "log_linear",
+        "prior_meta": {
+          "analogue_class": "quantum_platform_progress",
+          "metric": "annual_cost_usd",
+          "requested_model_type": "log_linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "neutral_atom",
+            "superconducting",
+            "trapped_ion"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 13.176168616687036
+      },
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": 13.826969787423483,
+        "cv_n_splits": 4,
+        "aicc": 248.5126383483981,
+        "fit_model_type": "linear",
+        "prior_meta": {
+          "analogue_class": "quantum_platform_progress",
+          "metric": "annual_cost_usd",
+          "requested_model_type": "linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "neutral_atom",
+            "superconducting",
+            "trapped_ion"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 13.826969787423483
+      },
+      "constant": {
+        "status": "ok",
+        "cv_mean_nll": 16.49598252479997,
+        "cv_n_splits": 4,
+        "aicc": 275.79868932466456,
+        "fit_model_type": "constant",
+        "selected_score": 16.49598252479997
+      }
+    },
+    "selected": {
+      "candidate": "log_linear",
+      "selected_score": 13.176168616687036,
+      "fit_model_type": "log_linear"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "log_linear": 0.9999976784361545,
+        "linear": 1.5855858929336478e-06,
+        "constant": 7.359779526179918e-07
+      }
+    }
+  }
+}

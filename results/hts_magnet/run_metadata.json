@@ -1,0 +1,23 @@
+{
+  "tech": "hts_magnet",
+  "name": "High-Temperature Superconductors",
+  "segment": "HTS conductor in high-field magnets",
+  "n_samples": 300,
+  "seed": 123,
+  "config": {
+    "beta": 0.0002,
+    "S_star": 0.2,
+    "horizon_years": 15,
+    "start_year": 2026,
+    "inertia": 0.6,
+    "pre_maturity_share_cap": 0.02,
+    "discount_rate": 0.1,
+    "params": {
+      "k0_geom": 50000.0,
+      "other_cost_per_Tm": 20000.0,
+      "J_e_min": 400.0,
+      "conductor_cost_max": 150.0,
+      "newtech_extra_penalty_per_Tm": 0.0
+    }
+  }
+}

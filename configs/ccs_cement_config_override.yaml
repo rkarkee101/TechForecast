@@ -1,0 +1,22 @@
+# Cement CCS config overrides (template)
+# Copy to: data/ccs_cement/config_override.yaml
+
+beta: 0.15
+S_star: 0.10
+horizon_years: 20
+start_year: 2026
+inertia: 0.70
+pre_maturity_share_cap: 0.01
+discount_rate: 0.09
+
+params:
+  plant_life_years: 25.0
+  uptime: 0.90
+  uptime_req: 0.85
+  electricity_price_per_kWh: 0.07
+  heat_price_per_GJ: 6.0
+  fom_per_tpy_yr: 35.0
+  solvent_cost_per_t: 6.0
+  transport_storage_per_t: 15.0
+  base_penalty_per_t: 0.0
+  newtech_extra_penalty_per_t: 0.0

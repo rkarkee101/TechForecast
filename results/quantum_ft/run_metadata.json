@@ -1,0 +1,27 @@
+{
+  "tech": "quantum_ft",
+  "name": "Quantum Computing (Fault-tolerant)",
+  "segment": "Fault-tolerant, defined chemistry task",
+  "n_samples": 300,
+  "seed": 123,
+  "config": {
+    "beta": 0.8,
+    "S_star": 0.05,
+    "horizon_years": 15,
+    "start_year": 2026,
+    "inertia": 0.8,
+    "pre_maturity_share_cap": 0.0,
+    "discount_rate": 0.12,
+    "params": {
+      "uptime": 0.6,
+      "Q_L": 200.0,
+      "G_L": 1000000000.0,
+      "epsilon": 0.01,
+      "p_th": 0.01,
+      "A": 0.1,
+      "kappa": 2.0,
+      "alpha": 1.0,
+      "newtech_extra_penalty_per_instance": 0.0
+    }
+  }
+}

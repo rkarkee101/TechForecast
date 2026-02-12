@@ -1,0 +1,19 @@
+# HTS magnet (high-field) config overrides (template)
+# Copy to: data/hts_magnet/config_override.yaml
+
+beta: 2.0e-4
+S_star: 0.20
+horizon_years: 15
+start_year: 2026
+inertia: 0.60
+pre_maturity_share_cap: 0.02
+discount_rate: 0.10
+
+params:
+  k0_geom: 50000.0
+  other_cost_per_Tm: 20000.0
+
+  # Qualification-style maturity gating
+  J_e_min: 400.0
+  conductor_cost_max: 150.0
+  newtech_extra_penalty_per_Tm: 0.0

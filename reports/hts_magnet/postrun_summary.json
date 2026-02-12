@@ -1,0 +1,27 @@
+{
+  "tech": "hts_magnet",
+  "headline": {
+    "P(parity by end)": "0.14",
+    "Parity year (median [p05, p95])": "2040 [2037, 2041]",
+    "P(reach S* by end)": "1.00",
+    "Success year (median [p05, p95])": "2026 [2026, 2027]",
+    "Target year for thresholds": "2040"
+  },
+  "requirements": {
+    "conductor_cost_per_kAm_max": 241.8552857829391
+  },
+  "parity_stats": {
+    "p_parity_by_end": 0.13666666666666666,
+    "parity_year_p50": 2040.0,
+    "parity_year_p05": 2037.0,
+    "parity_year_p95": 2041.0,
+    "parity_year_mean": 2039.341463414634
+  },
+  "success_stats": {
+    "p_success_by_end": 1.0,
+    "success_year_p50": 2026.0,
+    "success_year_p05": 2026.0,
+    "success_year_p95": 2027.0,
+    "success_year_mean": 2026.2366666666667
+  }
+}

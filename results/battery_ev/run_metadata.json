@@ -1,0 +1,28 @@
+{
+  "tech": "battery_ev",
+  "name": "Batteries (Passenger EV pack)",
+  "segment": "Passenger EV mainstream packs",
+  "n_samples": 300,
+  "seed": 123,
+  "config": {
+    "beta": 15.0,
+    "S_star": 0.15,
+    "horizon_years": 18,
+    "start_year": 2026,
+    "inertia": 0.5,
+    "pre_maturity_share_cap": 0.005,
+    "discount_rate": 0.08,
+    "params": {
+      "E_pack_kWh": 70.0,
+      "dod": 0.8,
+      "kWh_per_km": 0.18,
+      "charge_efficiency": 0.9,
+      "annual_km": 15000.0,
+      "vehicle_life_years": 10.0,
+      "electricity_price_per_kWh": 0.15,
+      "qualified_cycle_life_min": 1500.0,
+      "penalty_per_missing_cycle": 2e-06,
+      "newtech_extra_penalty_per_km": 0.0
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "tech": "quantum_ft",
+  "headline": {
+    "P(parity by end)": "0.00",
+    "Parity year (median [p05, p95])": "nan [nan, nan]",
+    "P(reach S* by end)": "0.00",
+    "Success year (median [p05, p95])": "nan [nan, nan]",
+    "Target year for thresholds": "2041"
+  },
+  "requirements": {
+    "d_max": NaN,
+    "p_phys_max": NaN,
+    "N_phys_min": NaN
+  },
+  "parity_stats": {
+    "p_parity_by_end": 0.0,
+    "parity_year_p50": NaN,
+    "parity_year_p05": NaN,
+    "parity_year_p95": NaN,
+    "parity_year_mean": NaN
+  },
+  "success_stats": {
+    "p_success_by_end": 0.0,
+    "success_year_p50": NaN,
+    "success_year_p05": NaN,
+    "success_year_p95": NaN,
+    "success_year_mean": NaN
+  }
+}

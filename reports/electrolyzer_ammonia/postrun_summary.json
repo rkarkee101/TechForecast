@@ -1,0 +1,28 @@
+{
+  "tech": "electrolyzer_ammonia",
+  "headline": {
+    "P(parity by end)": "0.85",
+    "Parity year (median [p05, p95])": "2035 [2030, 2045]",
+    "P(reach S* by end)": "1.00",
+    "Success year (median [p05, p95])": "2030 [2029, 2032]",
+    "Target year for thresholds": "2035"
+  },
+  "requirements": {
+    "capex_per_kW_max": 1921.5269044731824,
+    "kWh_per_kg_max": 44.10789479017606
+  },
+  "parity_stats": {
+    "p_parity_by_end": 0.8533333333333334,
+    "parity_year_p50": 2035.0,
+    "parity_year_p05": 2030.0,
+    "parity_year_p95": 2045.0,
+    "parity_year_mean": 2035.93359375
+  },
+  "success_stats": {
+    "p_success_by_end": 1.0,
+    "success_year_p50": 2030.0,
+    "success_year_p05": 2029.0,
+    "success_year_p95": 2032.0,
+    "success_year_mean": 2030.5333333333333
+  }
+}

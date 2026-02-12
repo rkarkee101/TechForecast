@@ -1,0 +1,27 @@
+# Utility PV segment config overrides (template)
+# Copy to: data/pv_utility/config_override.yaml
+
+beta: 5.0
+S_star: 0.20
+horizon_years: 20
+start_year: 2026
+inertia: 0.60
+pre_maturity_share_cap: 0.01
+discount_rate: 0.08
+
+params:
+  # BOS and operations
+  bos_area_cost_per_m2: 55.0
+  bos_fixed_cost_per_Wdc: 0.30
+  fom_per_kWac_yr: 15.0
+
+  # Resource / design
+  capacity_factor: 0.28
+  dc_ac_ratio: 1.30
+
+  # Bankability / financing penalties
+  bankable_d_max: 0.007
+  bankable_L_min: 25.0
+  penalty_per_frac_d: 600.0
+  penalty_per_year_short: 12.0
+  newtech_extra_penalty: 0.0

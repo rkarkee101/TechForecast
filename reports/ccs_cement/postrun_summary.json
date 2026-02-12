@@ -1,0 +1,27 @@
+{
+  "tech": "ccs_cement",
+  "headline": {
+    "P(parity by end)": "0.24",
+    "Parity year (median [p05, p95])": "2042 [2036, 2046]",
+    "P(reach S* by end)": "0.54",
+    "Success year (median [p05, p95])": "2035 [2028, 2045]",
+    "Target year for thresholds": "2042"
+  },
+  "requirements": {
+    "capex_per_tpy_max": 602.1775718907359
+  },
+  "parity_stats": {
+    "p_parity_by_end": 0.24333333333333335,
+    "parity_year_p50": 2042.0,
+    "parity_year_p05": 2035.6,
+    "parity_year_p95": 2046.0,
+    "parity_year_mean": 2041.7808219178082
+  },
+  "success_stats": {
+    "p_success_by_end": 0.5433333333333333,
+    "success_year_p50": 2035.0,
+    "success_year_p05": 2028.0,
+    "success_year_p95": 2045.0,
+    "success_year_mean": 2035.276073619632
+  }
+}

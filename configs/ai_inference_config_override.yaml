@@ -1,0 +1,20 @@
+# AI inference accelerator config overrides (template)
+# Copy to: data/ai_inference/config_override.yaml
+
+beta: 0.30
+S_star: 0.25
+horizon_years: 10
+start_year: 2026
+inertia: 0.70
+pre_maturity_share_cap: 0.02
+discount_rate: 0.10
+
+params:
+  amort_life_years: 3.0
+  utilization: 0.55
+  electricity_price_per_kWh: 0.12
+  PUE: 1.25
+  ops_cost_per_device_year: 2500.0
+  porting_cost_per_device: 1500.0
+  porting_amort_years: 2.0
+  newtech_extra_penalty_per_million_tokens: 0.0

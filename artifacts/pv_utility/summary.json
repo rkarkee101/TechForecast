@@ -1,0 +1,52 @@
+{
+  "tech": "pv_utility",
+  "name": "Photovoltaics (Utility-scale)",
+  "segment": "Utility PV new builds",
+  "config": {
+    "beta": 5.0,
+    "S_star": 0.2,
+    "horizon_years": 20,
+    "start_year": 2026,
+    "inertia": 0.6,
+    "pre_maturity_share_cap": 0.01,
+    "discount_rate": 0.08,
+    "params": {
+      "bos_area_cost_per_m2": 55.0,
+      "bos_fixed_cost_per_Wdc": 0.3,
+      "fom_per_kWac_yr": 15.0,
+      "capacity_factor": 0.28,
+      "dc_ac_ratio": 1.3,
+      "bankable_d_max": 0.007,
+      "bankable_L_min": 25.0,
+      "penalty_per_frac_d": 600.0,
+      "penalty_per_year_short": 12.0,
+      "newtech_extra_penalty": 0.0
+    }
+  },
+  "data_summary": {
+    "incumbent": {
+      "years_min": 2010,
+      "years_max": 2026,
+      "metrics": [
+        "degradation",
+        "eta",
+        "life",
+        "module_price_per_W"
+      ]
+    },
+    "newtech": {
+      "years_min": 2016,
+      "years_max": 2026,
+      "metrics": [
+        "degradation",
+        "eta",
+        "life",
+        "module_price_per_W"
+      ]
+    }
+  },
+  "Q0": {
+    "incumbent": 1500.0,
+    "newtech": 0.25
+  }
+}

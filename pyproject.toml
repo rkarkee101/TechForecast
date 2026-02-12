@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "techforecast"
+version = "0.2.1"
+description = "Technology forecasting toolkit with prerun/run/postrun pipelines"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "TechForecast Toolkit"}]
+license = {text = "MIT"}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["techforecast*"]
+
+[project.scripts]
+techforecast = "techforecast.cli:main"

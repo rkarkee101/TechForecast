@@ -1,0 +1,484 @@
+{
+  "pack_cost_per_kWh": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "pack_cost_per_kWh",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "learning_curve",
+          "weight": 0.9999995245097574,
+          "fit": {
+            "model_type": "learning_curve",
+            "params_mean": [
+              7.339718858975756,
+              -0.27732221096393006
+            ],
+            "params_cov": [
+              [
+                0.011046817490254721,
+                -0.0015830128491373474
+              ],
+              [
+                -0.0015830128491373474,
+                0.0002380923539660364
+              ]
+            ],
+            "sigma": 0.09424538230021899,
+            "meta": {
+              "value_col": "value",
+              "cum_col": "cum_output",
+              "name": "pack_cost_per_kWh"
+            }
+          }
+        },
+        {
+          "candidate": "log_linear",
+          "weight": 1.2902353963012673e-08,
+          "fit": {
+            "model_type": "log_linear",
+            "params_mean": [
+              170.41748838942908,
+              -0.08172598657264267
+            ],
+            "params_cov": [
+              [
+                499.0276628156347,
+                -0.24728677990218553
+              ],
+              [
+                -0.2472867799022281,
+                0.00012254085785660528
+              ]
+            ],
+            "sigma": 0.27023075695875104,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": true,
+              "name": "pack_cost_per_kWh"
+            }
+          }
+        },
+        {
+          "candidate": "linear",
+          "weight": 2.641698007107255e-07,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              49359.687915990304,
+              -24.324143658893753
+            ],
+            "params_cov": [
+              [
+                245093021.3364982,
+                -121452.71402564408
+              ],
+              [
+                -121452.71402567769,
+                60.1847011439476
+              ]
+            ],
+            "sigma": 158.105398259819,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "pack_cost_per_kWh"
+            }
+          }
+        },
+        {
+          "candidate": "two_factor_learning",
+          "weight": 1.984180880003648e-07,
+          "fit": {
+            "model_type": "two_factor_learning",
+            "params_mean": [
+              6.1365346702238135,
+              -0.0996416940435446,
+              -0.04230474604869593
+            ],
+            "params_cov": [
+              [
+                0.023784269134517727,
+                -0.0035068726607473126,
+                0.0008190817034814956
+              ],
+              [
+                -0.0035068726607473174,
+                0.0005286433720218135,
+                -0.00012347393411451477
+              ],
+              [
+                0.0008190817034815005,
+                -0.00012347393411451531,
+                5.060664325910338e-05
+              ]
+            ],
+            "sigma": 0.09424538230021899,
+            "meta": {
+              "value_col": "value",
+              "cum_col": "cum_output",
+              "time_col": "year",
+              "t0": 2018.0,
+              "name": "pack_cost_per_kWh"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "pack_cost_per_kWh",
+        "candidates": [
+          "two_factor_learning",
+          "learning_curve",
+          "log_linear",
+          "linear"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "two_factor_learning": {
+            "status": "ok",
+            "cv_mean_nll": 13.151210550365766,
+            "cv_n_splits": 12,
+            "aicc": 201.099840002602,
+            "fit_model_type": "two_factor_learning",
+            "prior_meta": {
+              "analogue_class": "battery_pack_cost",
+              "metric": "pack_cost_per_kWh",
+              "requested_model_type": "two_factor_learning",
+              "n_analogues_used": 4,
+              "analogue_ids": [
+                "LFP_EV",
+                "LiIon_EV",
+                "LiIon_consumer",
+                "NaIon_demo"
+              ],
+              "status": "ok",
+              "coef_dim": 3
+            },
+            "selected_score": 13.151210550365766
+          },
+          "learning_curve": {
+            "status": "ok",
+            "cv_mean_nll": 3.974674187803893,
+            "cv_n_splits": 12,
+            "aicc": 145.62232809170865,
+            "fit_model_type": "learning_curve",
+            "prior_meta": {
+              "analogue_class": "battery_pack_cost",
+              "metric": "pack_cost_per_kWh",
+              "requested_model_type": "learning_curve",
+              "n_analogues_used": 4,
+              "analogue_ids": [
+                "LFP_EV",
+                "LiIon_EV",
+                "LiIon_consumer",
+                "NaIon_demo"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 3.974674187803893
+          },
+          "log_linear": {
+            "status": "ok",
+            "cv_mean_nll": 5.509444079057306,
+            "cv_n_splits": 12,
+            "aicc": 197.88928381461452,
+            "fit_model_type": "log_linear",
+            "prior_meta": {
+              "analogue_class": "battery_pack_cost",
+              "metric": "pack_cost_per_kWh",
+              "requested_model_type": "log_linear",
+              "n_analogues_used": 4,
+              "analogue_ids": [
+                "LFP_EV",
+                "LiIon_EV",
+                "LiIon_consumer",
+                "NaIon_demo"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 5.509444079057306
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": 6.441077943007133,
+            "cv_n_splits": 12,
+            "aicc": 226.24432758260838,
+            "fit_model_type": "linear",
+            "prior_meta": {
+              "analogue_class": "battery_pack_cost",
+              "metric": "pack_cost_per_kWh",
+              "requested_model_type": "linear",
+              "n_analogues_used": 4,
+              "analogue_ids": [
+                "LFP_EV",
+                "LiIon_EV",
+                "LiIon_consumer",
+                "NaIon_demo"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 6.441077943007133
+          }
+        },
+        "selected": {
+          "candidate": "learning_curve",
+          "selected_score": 3.974674187803893,
+          "fit_model_type": "learning_curve"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "learning_curve": 0.9999995245097574,
+            "log_linear": 1.2902353963012673e-08,
+            "linear": 2.641698007107255e-07,
+            "two_factor_learning": 1.984180880003648e-07
+          }
+        }
+      },
+      "auto_selected_from": [
+        "two_factor_learning",
+        "learning_curve",
+        "log_linear",
+        "linear"
+      ],
+      "auto_selected_candidate": "learning_curve",
+      "prior_source": "none"
+    }
+  },
+  "cycle_life": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "cycle_life",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "linear",
+          "weight": 0.636504157318819,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              -250899.3204028709,
+              125.41415500154477
+            ],
+            "params_cov": [
+              [
+                209473082.48847297,
+                -103801.7086117797
+              ],
+              [
+                -103801.70861177347,
+                51.437913088105404
+              ]
+            ],
+            "sigma": 144.86776426408807,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "cycle_life"
+            }
+          }
+        },
+        {
+          "candidate": "logistic",
+          "weight": 0.36349464590602176,
+          "fit": {
+            "model_type": "logistic",
+            "params_mean": [
+              200.00000000000003,
+              3021.219914515686,
+              0.26078678886686646,
+              2013.4904870497778
+            ],
+            "params_cov": [
+              [
+                135693.3621373329,
+                -19533.38189956538,
+                13.918876392853447,
+                348.04359384988584
+              ],
+              [
+                -19533.381899565386,
+                4739.590992006979,
+                -2.48008332069602,
+                -44.1749007872269
+              ],
+              [
+                13.918876392853447,
+                -2.48008332069602,
+                0.001598192431728242,
+                0.03449163536474095
+              ],
+              [
+                348.0435938498858,
+                -44.174900787226896,
+                0.03449163536474095,
+                0.9205543519220102
+              ]
+            ],
+            "sigma": 49.035013915083844,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "name": "cycle_life"
+            }
+          }
+        },
+        {
+          "candidate": "log_linear",
+          "weight": 5.596598419956584e-07,
+          "fit": {
+            "model_type": "log_linear",
+            "params_mean": [
+              -123.79597534380252,
+              0.06513100702427724
+            ],
+            "params_cov": [
+              [
+                167.54791521770923,
+                -0.08302622784431918
+              ],
+              [
+                -0.08302622784431421,
+                4.1142828465972637e-05
+              ]
+            ],
+            "sigma": 0.12956185580785162,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": true,
+              "name": "cycle_life"
+            }
+          }
+        },
+        {
+          "candidate": "constant",
+          "weight": 6.371153172471179e-07,
+          "fit": {
+            "model_type": "constant",
+            "params_mean": [
+              2186.444390218365
+            ],
+            "params_cov": [
+              [
+                419733.38245750783
+              ]
+            ],
+            "sigma": 647.8683372858314,
+            "meta": {
+              "name": "cycle_life"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "cycle_life",
+        "candidates": [
+          "logistic",
+          "log_linear",
+          "linear",
+          "constant"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "logistic": {
+            "status": "ok",
+            "cv_mean_nll": 6.939130623129555,
+            "cv_n_splits": 12,
+            "aicc": 192.04463241268118,
+            "fit_model_type": "logistic",
+            "selected_score": 6.939130623129555
+          },
+          "log_linear": {
+            "status": "ok",
+            "cv_mean_nll": 8.07680649824169,
+            "cv_n_splits": 12,
+            "aicc": 244.3132629576592,
+            "fit_model_type": "log_linear",
+            "selected_score": 8.07680649824169
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": 6.738159654192979,
+            "cv_n_splits": 12,
+            "aicc": 222.48749165847755,
+            "fit_model_type": "linear",
+            "selected_score": 6.738159654192979
+          },
+          "constant": {
+            "status": "ok",
+            "cv_mean_nll": 8.249930219179424,
+            "cv_n_splits": 12,
+            "aicc": 272.20642773133613,
+            "fit_model_type": "constant",
+            "selected_score": 8.249930219179424
+          }
+        },
+        "selected": {
+          "candidate": "linear",
+          "selected_score": 6.738159654192979,
+          "fit_model_type": "linear"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "linear": 0.636504157318819,
+            "logistic": 0.36349464590602176,
+            "log_linear": 5.596598419956584e-07,
+            "constant": 6.371153172471179e-07
+          }
+        }
+      },
+      "auto_selected_from": [
+        "logistic",
+        "log_linear",
+        "linear",
+        "constant"
+      ],
+      "auto_selected_candidate": "linear",
+      "prior_source": "none"
+    }
+  }
+}

@@ -1,0 +1,190 @@
+{
+  "conductor_cost_per_kAm": {
+    "metric": "conductor_cost_per_kAm",
+    "candidates": [
+      "two_factor_learning",
+      "learning_curve",
+      "log_linear",
+      "linear"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "two_factor_learning": {
+        "status": "ok",
+        "cv_mean_nll": 2.451382394360042,
+        "cv_n_splits": 12,
+        "aicc": 95.18748356479266,
+        "fit_model_type": "two_factor_learning",
+        "prior_meta": {
+          "analogue_class": "hts_conductor_cost",
+          "metric": "conductor_cost_per_kAm",
+          "requested_model_type": "two_factor_learning",
+          "n_analogues_used": 4,
+          "analogue_ids": [
+            "Bi2212_wire",
+            "Nb3Sn_wire",
+            "NbTi_wire",
+            "REBCO_tape"
+          ],
+          "status": "ok",
+          "coef_dim": 3
+        },
+        "selected_score": 2.451382394360042
+      },
+      "learning_curve": {
+        "status": "ok",
+        "cv_mean_nll": 2.451379953565486,
+        "cv_n_splits": 12,
+        "aicc": 91.7038699030744,
+        "fit_model_type": "learning_curve",
+        "prior_meta": {
+          "analogue_class": "hts_conductor_cost",
+          "metric": "conductor_cost_per_kAm",
+          "requested_model_type": "learning_curve",
+          "n_analogues_used": 4,
+          "analogue_ids": [
+            "Bi2212_wire",
+            "Nb3Sn_wire",
+            "NbTi_wire",
+            "REBCO_tape"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 2.451379953565486
+      },
+      "log_linear": {
+        "status": "ok",
+        "cv_mean_nll": 3.7005879184221633,
+        "cv_n_splits": 12,
+        "aicc": 139.39051137396777,
+        "fit_model_type": "log_linear",
+        "prior_meta": {
+          "analogue_class": "hts_conductor_cost",
+          "metric": "conductor_cost_per_kAm",
+          "requested_model_type": "log_linear",
+          "n_analogues_used": 4,
+          "analogue_ids": [
+            "Bi2212_wire",
+            "Nb3Sn_wire",
+            "NbTi_wire",
+            "REBCO_tape"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 3.7005879184221633
+      },
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": 4.499686736681625,
+        "cv_n_splits": 12,
+        "aicc": 152.5358404203284,
+        "fit_model_type": "linear",
+        "prior_meta": {
+          "analogue_class": "hts_conductor_cost",
+          "metric": "conductor_cost_per_kAm",
+          "requested_model_type": "linear",
+          "n_analogues_used": 4,
+          "analogue_ids": [
+            "Bi2212_wire",
+            "Nb3Sn_wire",
+            "NbTi_wire",
+            "REBCO_tape"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 4.499686736681625
+      }
+    },
+    "selected": {
+      "candidate": "learning_curve",
+      "selected_score": 2.451379953565486,
+      "fit_model_type": "learning_curve"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "learning_curve": 0.5008609706185577,
+        "two_factor_learning": 0.4991387357013787,
+        "log_linear": 1.0406551712128427e-07,
+        "linear": 1.896145465823569e-07
+      }
+    }
+  },
+  "J_e_A_per_mm2": {
+    "metric": "J_e_A_per_mm2",
+    "candidates": [
+      "logistic",
+      "log_linear",
+      "linear",
+      "constant"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "logistic": {
+        "status": "ok",
+        "cv_mean_nll": 6.973568849987889,
+        "cv_n_splits": 12,
+        "aicc": 111.29593121628085,
+        "fit_model_type": "logistic",
+        "selected_score": 6.973568849987889
+      },
+      "log_linear": {
+        "status": "ok",
+        "cv_mean_nll": 4.43940550118594,
+        "cv_n_splits": 12,
+        "aicc": 157.28254453203695,
+        "fit_model_type": "log_linear",
+        "selected_score": 4.43940550118594
+      },
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": 3.739636062371753,
+        "cv_n_splits": 12,
+        "aicc": 152.6619270570084,
+        "fit_model_type": "linear",
+        "selected_score": 3.739636062371753
+      },
+      "constant": {
+        "status": "ok",
+        "cv_mean_nll": 6.899676656627814,
+        "cv_n_splits": 12,
+        "aicc": 216.60036471841502,
+        "fit_model_type": "constant",
+        "selected_score": 6.899676656627814
+      }
+    },
+    "selected": {
+      "candidate": "linear",
+      "selected_score": 3.739636062371753,
+      "fit_model_type": "linear"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "linear": 0.9999991655207242,
+        "log_linear": 3.4116459631422216e-08,
+        "constant": 4.028482677735161e-07,
+        "logistic": 3.975145484318958e-07
+      }
+    }
+  }
+}

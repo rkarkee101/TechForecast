@@ -1,0 +1,674 @@
+{
+  "eta": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "eta",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "logistic",
+          "weight": 0.8775592825345069,
+          "fit": {
+            "model_type": "logistic",
+            "params_mean": [
+              0.10000000000011308,
+              0.2228881338104539,
+              0.21067502259767118,
+              2009.9951134033286
+            ],
+            "params_cov": [
+              [
+                0.00043981908492896646,
+                -2.3984727801196533e-05,
+                0.00046047184214824264,
+                0.03081228380646937
+              ],
+              [
+                -2.3984727801196533e-05,
+                1.8487478680159547e-06,
+                -2.8926344447298172e-05,
+                -0.0016656890331405794
+              ],
+              [
+                0.0004604718421482426,
+                -2.8926344447298165e-05,
+                0.0005169208895266045,
+                0.032299371270047124
+              ],
+              [
+                0.030812283806469366,
+                -0.0016656890331405792,
+                0.032299371270047124,
+                2.1635091231714534
+              ]
+            ],
+            "sigma": 0.0007376099834107455,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "name": "eta"
+            }
+          }
+        },
+        {
+          "candidate": "linear",
+          "weight": 0.12244070940536537,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              -6.987035656938946,
+              0.0035606326906996977
+            ],
+            "params_cov": [
+              [
+                0.2284046801513924,
+                -0.00011318301985626122
+              ],
+              [
+                -0.0001131830198562377,
+                5.608672936386245e-08
+              ]
+            ],
+            "sigma": 0.004783658227051192,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "eta"
+            }
+          }
+        },
+        {
+          "candidate": "constant",
+          "weight": 8.060127738690417e-09,
+          "fit": {
+            "model_type": "constant",
+            "params_mean": [
+              0.19832111288799165
+            ],
+            "params_cov": [
+              [
+                0.00034474486774671787
+              ]
+            ],
+            "sigma": 0.018567306421414978,
+            "meta": {
+              "name": "eta"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "eta",
+        "candidates": [
+          "logistic",
+          "linear",
+          "constant"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "logistic": {
+            "status": "ok",
+            "cv_mean_nll": -3.9270703853097984,
+            "cv_n_splits": 12,
+            "aicc": -185.51278634439646,
+            "fit_model_type": "logistic",
+            "selected_score": -3.9270703853097984
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": -3.343055596181351,
+            "cv_n_splits": 12,
+            "aicc": -127.55662601935384,
+            "fit_model_type": "linear",
+            "selected_score": -3.343055596181351
+          },
+          "constant": {
+            "status": "ok",
+            "cv_mean_nll": -2.252073621099663,
+            "cv_n_splits": 12,
+            "aicc": -83.43494779475586,
+            "fit_model_type": "constant",
+            "selected_score": -2.252073621099663
+          }
+        },
+        "selected": {
+          "candidate": "logistic",
+          "selected_score": -3.9270703853097984,
+          "fit_model_type": "logistic"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "logistic": 0.8775592825345069,
+            "linear": 0.12244070940536537,
+            "constant": 8.060127738690417e-09
+          }
+        }
+      },
+      "auto_selected_from": [
+        "logistic",
+        "linear",
+        "constant"
+      ],
+      "auto_selected_candidate": "logistic",
+      "prior_source": "none"
+    }
+  },
+  "module_price_per_W": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "module_price_per_W",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "learning_curve",
+          "weight": 0.9999994953012994,
+          "fit": {
+            "model_type": "learning_curve",
+            "params_mean": [
+              1.9185151816035952,
+              -0.3269257534132002
+            ],
+            "params_cov": [
+              [
+                0.01223570805962208,
+                -0.0018856530235796527
+              ],
+              [
+                -0.0018856530235796514,
+                0.00029746753711281586
+              ]
+            ],
+            "sigma": 0.06935614500648217,
+            "meta": {
+              "value_col": "value",
+              "cum_col": "cum_output",
+              "name": "module_price_per_W"
+            }
+          }
+        },
+        {
+          "candidate": "log_linear",
+          "weight": 8.321689167489776e-08,
+          "fit": {
+            "model_type": "log_linear",
+            "params_mean": [
+              125.535478545608,
+              -0.062286180872536095
+            ],
+            "params_cov": [
+              [
+                155.9283128133659,
+                -0.07726828239071563
+              ],
+              [
+                -0.07726828239071692,
+                3.828958557435024e-05
+              ]
+            ],
+            "sigma": 0.1381929522086859,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": true,
+              "name": "module_price_per_W"
+            }
+          }
+        },
+        {
+          "candidate": "two_factor_learning",
+          "weight": 7.445587769956822e-08,
+          "fit": {
+            "model_type": "two_factor_learning",
+            "params_mean": [
+              1.0016709546688487,
+              -0.1831875398654705,
+              -0.023713704744649722
+            ],
+            "params_cov": [
+              [
+                0.036967877241771696,
+                -0.005798019020678435,
+                0.001003658072562681
+              ],
+              [
+                -0.0057980190206784275,
+                0.0009163481859785784,
+                -0.00015862360059965396
+              ],
+              [
+                0.0010036580725626839,
+                -0.0001586236005996546,
+                3.924661380909247e-05
+              ]
+            ],
+            "sigma": 0.06935614500648217,
+            "meta": {
+              "value_col": "value",
+              "cum_col": "cum_output",
+              "time_col": "year",
+              "t0": 2018.0,
+              "name": "module_price_per_W"
+            }
+          }
+        },
+        {
+          "candidate": "linear",
+          "weight": 3.470259312030081e-07,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              114.251329631997,
+              -0.056170473030988516
+            ],
+            "params_cov": [
+              [
+                435.59436423396687,
+                -0.21585321957355644
+              ],
+              [
+                -0.21585321957360834,
+                0.00010696393465546504
+              ]
+            ],
+            "sigma": 0.20895103950397081,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "module_price_per_W"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "module_price_per_W",
+        "candidates": [
+          "two_factor_learning",
+          "learning_curve",
+          "log_linear",
+          "linear"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "two_factor_learning": {
+            "status": "ok",
+            "cv_mean_nll": -0.5262791772836029,
+            "cv_n_splits": 12,
+            "aicc": -42.604148865646415,
+            "fit_model_type": "two_factor_learning",
+            "prior_meta": {
+              "analogue_class": "pv_module_price",
+              "metric": "module_price_per_W",
+              "requested_model_type": "two_factor_learning",
+              "n_analogues_used": 4,
+              "analogue_ids": [
+                "CIGS_module",
+                "CdTe_module",
+                "Tandem_proto",
+                "cSi_module"
+              ],
+              "status": "ok",
+              "coef_dim": 3
+            },
+            "selected_score": -0.5262791772836029
+          },
+          "learning_curve": {
+            "status": "ok",
+            "cv_mean_nll": -2.0752353791078835,
+            "cv_n_splits": 12,
+            "aicc": -56.86179118545801,
+            "fit_model_type": "learning_curve",
+            "prior_meta": {
+              "analogue_class": "pv_module_price",
+              "metric": "module_price_per_W",
+              "requested_model_type": "learning_curve",
+              "n_analogues_used": 4,
+              "analogue_ids": [
+                "CIGS_module",
+                "CdTe_module",
+                "Tandem_proto",
+                "cSi_module"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": -2.0752353791078835
+          },
+          "log_linear": {
+            "status": "ok",
+            "cv_mean_nll": -0.5820307891282103,
+            "cv_n_splits": 12,
+            "aicc": -17.566319916302312,
+            "fit_model_type": "log_linear",
+            "prior_meta": {
+              "analogue_class": "pv_module_price",
+              "metric": "module_price_per_W",
+              "requested_model_type": "log_linear",
+              "n_analogues_used": 4,
+              "analogue_ids": [
+                "CIGS_module",
+                "CdTe_module",
+                "Tandem_proto",
+                "cSi_module"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": -0.5820307891282103
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": 0.1774045946600479,
+            "cv_n_splits": 12,
+            "aicc": 0.8580177728429219,
+            "fit_model_type": "linear",
+            "prior_meta": {
+              "analogue_class": "pv_module_price",
+              "metric": "module_price_per_W",
+              "requested_model_type": "linear",
+              "n_analogues_used": 4,
+              "analogue_ids": [
+                "CIGS_module",
+                "CdTe_module",
+                "Tandem_proto",
+                "cSi_module"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 0.1774045946600479
+          }
+        },
+        "selected": {
+          "candidate": "learning_curve",
+          "selected_score": -2.0752353791078835,
+          "fit_model_type": "learning_curve"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "learning_curve": 0.9999994953012994,
+            "log_linear": 8.321689167489776e-08,
+            "two_factor_learning": 7.445587769956822e-08,
+            "linear": 3.470259312030081e-07
+          }
+        }
+      },
+      "auto_selected_from": [
+        "two_factor_learning",
+        "learning_curve",
+        "log_linear",
+        "linear"
+      ],
+      "auto_selected_candidate": "learning_curve",
+      "prior_source": "none"
+    }
+  },
+  "degradation": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "degradation",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "logistic",
+          "weight": 0.9999994345752853,
+          "fit": {
+            "model_type": "logistic",
+            "params_mean": [
+              0.003999811522486367,
+              0.0238925794573033,
+              -0.06334439387257662,
+              1996.6634110980117
+            ],
+            "params_cov": [
+              [
+                2.725479366371481e-07,
+                -3.786370582503416e-06,
+                -6.653381953402645e-06,
+                0.004969066271515303
+              ],
+              [
+                -3.786370582503415e-06,
+                5.430827783555225e-05,
+                9.394386649633068e-05,
+                -0.07126219739299018
+              ],
+              [
+                -6.653381953402644e-06,
+                9.394386649633068e-05,
+                0.0001637854236140886,
+                -0.12328701834145969
+              ],
+              [
+                0.004969066271515303,
+                -0.0712621973929902,
+                -0.12328701834145969,
+                93.51136251292371
+              ]
+            ],
+            "sigma": 1.0013903347720776e-05,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "name": "degradation"
+            }
+          }
+        },
+        {
+          "candidate": "log_linear",
+          "weight": 1.317590482779543e-08,
+          "fit": {
+            "model_type": "log_linear",
+            "params_mean": [
+              45.89220366747739,
+              -0.0251267192919098
+            ],
+            "params_cov": [
+              [
+                8.043018163591722,
+                -0.003985614847781052
+              ],
+              [
+                -0.003985614847780223,
+                1.9750321346786505e-06
+              ]
+            ],
+            "sigma": 0.028386847780142648,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": true,
+              "name": "degradation"
+            }
+          }
+        },
+        {
+          "candidate": "linear",
+          "weight": 2.867089088702302e-07,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              0.42320847114376337,
+              -0.00020566267214538607
+            ],
+            "params_cov": [
+              [
+                0.009981244900543572,
+                -4.946078333507136e-06
+              ],
+              [
+                -4.946078333506107e-06,
+                2.450980343660908e-09
+              ]
+            ],
+            "sigma": 0.001,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "degradation"
+            }
+          }
+        },
+        {
+          "candidate": "constant",
+          "weight": 2.655399010410048e-07,
+          "fit": {
+            "model_type": "constant",
+            "params_mean": [
+              0.0081811987544669
+            ],
+            "params_cov": [
+              [
+                1.0867458914722347e-06
+              ]
+            ],
+            "sigma": 0.0010424710506638708,
+            "meta": {
+              "name": "degradation"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "degradation",
+        "candidates": [
+          "logistic",
+          "log_linear",
+          "linear",
+          "constant"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "logistic": {
+            "status": "ok",
+            "cv_mean_nll": -8.830489740916137,
+            "cv_n_splits": 12,
+            "aicc": -331.6937716743288,
+            "fit_model_type": "logistic",
+            "selected_score": -8.830489740916137
+          },
+          "log_linear": {
+            "status": "ok",
+            "cv_mean_nll": -7.963195828611352,
+            "cv_n_splits": 12,
+            "aicc": -245.33838503389558,
+            "fit_model_type": "log_linear",
+            "selected_score": -7.963195828611352
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": -5.981457253023287,
+            "cv_n_splits": 12,
+            "aicc": -195.64291293040708,
+            "fit_model_type": "linear",
+            "selected_score": -5.981457253023287
+          },
+          "constant": {
+            "status": "ok",
+            "cv_mean_nll": -4.935854318752914,
+            "cv_n_splits": 12,
+            "aicc": -181.34843372392288,
+            "fit_model_type": "constant",
+            "selected_score": -4.935854318752914
+          }
+        },
+        "selected": {
+          "candidate": "logistic",
+          "selected_score": -8.830489740916137,
+          "fit_model_type": "logistic"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "logistic": 0.9999994345752853,
+            "log_linear": 1.317590482779543e-08,
+            "linear": 2.867089088702302e-07,
+            "constant": 2.655399010410048e-07
+          }
+        }
+      },
+      "auto_selected_from": [
+        "logistic",
+        "log_linear",
+        "linear",
+        "constant"
+      ],
+      "auto_selected_candidate": "logistic",
+      "prior_source": "none"
+    }
+  },
+  "life": {
+    "model_type": "constant",
+    "params_mean": [
+      30.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "life",
+      "prior_source": "none"
+    }
+  }
+}

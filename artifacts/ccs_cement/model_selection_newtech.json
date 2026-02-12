@@ -1,0 +1,252 @@
+{
+  "capex_per_tpy": {
+    "metric": "capex_per_tpy",
+    "candidates": [
+      "two_factor_learning",
+      "learning_curve",
+      "log_linear",
+      "linear"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "two_factor_learning": {
+        "status": "ok",
+        "cv_mean_nll": 4.474476233874338,
+        "cv_n_splits": 7,
+        "aicc": 121.20396532609229,
+        "fit_model_type": "two_factor_learning",
+        "prior_meta": {
+          "analogue_class": "ccs_capture_capex",
+          "metric": "capex_per_tpy",
+          "requested_model_type": "two_factor_learning",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "Amine_postcomb",
+            "Calcium_looping",
+            "Oxyfuel"
+          ],
+          "status": "ok",
+          "coef_dim": 3
+        },
+        "selected_score": 4.474476233874338
+      },
+      "learning_curve": {
+        "status": "ok",
+        "cv_mean_nll": 4.503970511119543,
+        "cv_n_splits": 7,
+        "aicc": 117.91705035761262,
+        "fit_model_type": "learning_curve",
+        "prior_meta": {
+          "analogue_class": "ccs_capture_capex",
+          "metric": "capex_per_tpy",
+          "requested_model_type": "learning_curve",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "Amine_postcomb",
+            "Calcium_looping",
+            "Oxyfuel"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 4.503970511119543
+      },
+      "log_linear": {
+        "status": "ok",
+        "cv_mean_nll": 5.599907785864884,
+        "cv_n_splits": 7,
+        "aicc": 153.23959864836462,
+        "fit_model_type": "log_linear",
+        "prior_meta": {
+          "analogue_class": "ccs_capture_capex",
+          "metric": "capex_per_tpy",
+          "requested_model_type": "log_linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "Amine_postcomb",
+            "Calcium_looping",
+            "Oxyfuel"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 5.599907785864884
+      },
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": 6.906140265391835,
+        "cv_n_splits": 7,
+        "aicc": 160.14159969287437,
+        "fit_model_type": "linear",
+        "prior_meta": {
+          "analogue_class": "ccs_capture_capex",
+          "metric": "capex_per_tpy",
+          "requested_model_type": "linear",
+          "n_analogues_used": 3,
+          "analogue_ids": [
+            "Amine_postcomb",
+            "Calcium_looping",
+            "Oxyfuel"
+          ],
+          "status": "ok",
+          "coef_dim": 2
+        },
+        "selected_score": 6.906140265391835
+      }
+    },
+    "selected": {
+      "candidate": "two_factor_learning",
+      "selected_score": 4.474476233874338,
+      "fit_model_type": "two_factor_learning"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "two_factor_learning": 0.9999740145626451,
+        "learning_curve": 2.598354182694984e-05,
+        "log_linear": 4.5670212510149386e-10,
+        "linear": 1.4388258886445372e-09
+      }
+    }
+  },
+  "electricity_kWh_per_t": {
+    "metric": "electricity_kWh_per_t",
+    "candidates": [
+      "logistic",
+      "log_linear",
+      "linear",
+      "constant"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "logistic": {
+        "status": "ok",
+        "cv_mean_nll": 4.612386599133935,
+        "cv_n_splits": 7,
+        "aicc": -32.495172571956864,
+        "fit_model_type": "logistic",
+        "selected_score": 4.612386599133935
+      },
+      "log_linear": {
+        "status": "ok",
+        "cv_mean_nll": 1.3362168538041335,
+        "cv_n_splits": 7,
+        "aicc": 52.54135806594052,
+        "fit_model_type": "log_linear",
+        "selected_score": 1.3362168538041335
+      },
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": 1.3860868436609477,
+        "cv_n_splits": 7,
+        "aicc": 52.251824731846696,
+        "fit_model_type": "linear",
+        "selected_score": 1.3860868436609477
+      },
+      "constant": {
+        "status": "ok",
+        "cv_mean_nll": 4.584640982910055,
+        "cv_n_splits": 7,
+        "aicc": 95.53394534781854,
+        "fit_model_type": "constant",
+        "selected_score": 4.584640982910055
+      }
+    },
+    "selected": {
+      "candidate": "log_linear",
+      "selected_score": 1.3362168538041335,
+      "fit_model_type": "log_linear"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "log_linear": 0.999976671010831,
+        "linear": 2.313349148070885e-05,
+        "constant": 9.819389153685536e-08,
+        "logistic": 9.730379668703072e-08
+      }
+    }
+  },
+  "heat_GJ_per_t": {
+    "metric": "heat_GJ_per_t",
+    "candidates": [
+      "logistic",
+      "log_linear",
+      "linear",
+      "constant"
+    ],
+    "auto_strategy": "stacking",
+    "scoring": {
+      "method": "rolling_origin_cv_nll",
+      "min_train": 5,
+      "fallback": "AICc"
+    },
+    "candidate_scores": {
+      "logistic": {
+        "status": "ok",
+        "cv_mean_nll": -4.436522573022579,
+        "cv_n_splits": 7,
+        "aicc": -98.36193548362175,
+        "fit_model_type": "logistic",
+        "selected_score": -4.436522573022579
+      },
+      "log_linear": {
+        "status": "ok",
+        "cv_mean_nll": -2.2877064449666413,
+        "cv_n_splits": 7,
+        "aicc": -34.51020052201522,
+        "fit_model_type": "log_linear",
+        "selected_score": -2.2877064449666413
+      },
+      "linear": {
+        "status": "ok",
+        "cv_mean_nll": -2.238254089315398,
+        "cv_n_splits": 7,
+        "aicc": -34.73235765958603,
+        "fit_model_type": "linear",
+        "selected_score": -2.238254089315398
+      },
+      "constant": {
+        "status": "ok",
+        "cv_mean_nll": 0.9603000499336883,
+        "cv_n_splits": 7,
+        "aicc": 8.549762956385786,
+        "fit_model_type": "constant",
+        "selected_score": 0.9603000499336883
+      }
+    },
+    "selected": {
+      "candidate": "logistic",
+      "selected_score": -4.436522573022579,
+      "fit_model_type": "logistic"
+    },
+    "ensemble": {
+      "method": "stacking",
+      "entropy_reg": 0.0,
+      "top_k": 5,
+      "min_weight": 0.0,
+      "weights": {
+        "logistic": 0.9999989677104244,
+        "log_linear": 1.934053958626817e-07,
+        "linear": 2.1318335446952547e-07,
+        "constant": 6.257008251753992e-07
+      }
+    }
+  }
+}

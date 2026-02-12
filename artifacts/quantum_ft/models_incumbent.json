@@ -1,0 +1,734 @@
+{
+  "p_phys": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "p_phys",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "log_linear",
+          "weight": 0.99999873615915,
+          "fit": {
+            "model_type": "log_linear",
+            "params_mean": [
+              190.07749321318573,
+              -0.09701773824210652
+            ],
+            "params_cov": [
+              [
+                164.52718792406216,
+                -0.08144882347885321
+              ],
+              [
+                -0.08144882347884215,
+                4.0321204358335256e-05
+              ]
+            ],
+            "sigma": 0.08708233651742212,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": true,
+              "name": "p_phys"
+            }
+          }
+        },
+        {
+          "candidate": "linear",
+          "weight": 5.45472746935706e-07,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              0.5806792592539424,
+              -0.00028600944338586626
+            ],
+            "params_cov": [
+              [
+                0.02241985476682169,
+                -1.109889992265246e-05
+              ],
+              [
+                -1.1098899922649959e-05,
+                5.494504912206186e-09
+              ]
+            ],
+            "sigma": 0.001,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "p_phys"
+            }
+          }
+        },
+        {
+          "candidate": "constant",
+          "weight": 7.183681028953454e-07,
+          "fit": {
+            "model_type": "constant",
+            "params_mean": [
+              0.002940183614641838
+            ],
+            "params_cov": [
+              [
+                1.2743341245713006e-06
+              ]
+            ],
+            "sigma": 0.0011288640859604404,
+            "meta": {
+              "name": "p_phys"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "p_phys",
+        "candidates": [
+          "log_linear",
+          "linear",
+          "constant"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "log_linear": {
+            "status": "ok",
+            "cv_mean_nll": -8.010725860191275,
+            "cv_n_splits": 8,
+            "aicc": -184.04716051255264,
+            "fit_model_type": "log_linear",
+            "prior_meta": {
+              "analogue_class": "quantum_platform_progress",
+              "metric": "p_phys",
+              "requested_model_type": "log_linear",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "neutral_atom",
+                "superconducting",
+                "trapped_ion"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": -8.010725860191275
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": -5.951588619303157,
+            "cv_n_splits": 8,
+            "aicc": -146.63841751723885,
+            "fit_model_type": "linear",
+            "prior_meta": {
+              "analogue_class": "quantum_platform_progress",
+              "metric": "p_phys",
+              "requested_model_type": "linear",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "neutral_atom",
+                "superconducting",
+                "trapped_ion"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": -5.951588619303157
+          },
+          "constant": {
+            "status": "ok",
+            "cv_mean_nll": -4.915457599522222,
+            "cv_n_splits": 8,
+            "aicc": -135.35772615987156,
+            "fit_model_type": "constant",
+            "selected_score": -4.915457599522222
+          }
+        },
+        "selected": {
+          "candidate": "log_linear",
+          "selected_score": -8.010725860191275,
+          "fit_model_type": "log_linear"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "log_linear": 0.99999873615915,
+            "linear": 5.45472746935706e-07,
+            "constant": 7.183681028953454e-07
+          }
+        }
+      },
+      "auto_selected_from": [
+        "log_linear",
+        "linear",
+        "constant"
+      ],
+      "auto_selected_candidate": "log_linear",
+      "prior_source": "none"
+    }
+  },
+  "tau_phys_s": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "tau_phys_s",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "log_linear",
+          "weight": 0.9999991917708837,
+          "fit": {
+            "model_type": "log_linear",
+            "params_mean": [
+              84.88503028509086,
+              -0.04901017213014435
+            ],
+            "params_cov": [
+              [
+                41.72336911246601,
+                -0.02065506235572986
+              ],
+              [
+                -0.020655062355726655,
+                1.0225279050583347e-05
+              ]
+            ],
+            "sigma": 0.043541168258710426,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": true,
+              "name": "tau_phys_s"
+            }
+          }
+        },
+        {
+          "candidate": "constant",
+          "weight": 4.1068315458903923e-07,
+          "fit": {
+            "model_type": "constant",
+            "params_mean": [
+              7.538502284120082e-07
+            ],
+            "params_cov": [
+              [
+                2.1392102389169133e-14
+              ]
+            ],
+            "sigma": 1.4626039241424568e-07,
+            "meta": {
+              "name": "tau_phys_s"
+            }
+          }
+        },
+        {
+          "candidate": "linear",
+          "weight": 3.9754596178364965e-07,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              -0.009514724612552575,
+              4.710616611657977e-06
+            ],
+            "params_cov": [
+              [
+                0.021719989197990727,
+                -1.0752433008008342e-05
+              ],
+              [
+                -1.0752433008008521e-05,
+                5.3229872261131316e-09
+              ]
+            ],
+            "sigma": 0.001,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "tau_phys_s"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "tau_phys_s",
+        "candidates": [
+          "log_linear",
+          "linear",
+          "constant"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "log_linear": {
+            "status": "ok",
+            "cv_mean_nll": -16.850937264039413,
+            "cv_n_splits": 8,
+            "aicc": -415.8354069539088,
+            "fit_model_type": "log_linear",
+            "prior_meta": {
+              "analogue_class": "quantum_platform_progress",
+              "metric": "tau_phys_s",
+              "requested_model_type": "log_linear",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "neutral_atom",
+                "superconducting",
+                "trapped_ion"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": -16.850937264039413
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": -5.984093856336815,
+            "cv_n_splits": 8,
+            "aicc": 11999924.825275866,
+            "fit_model_type": "linear",
+            "prior_meta": {
+              "analogue_class": "quantum_platform_progress",
+              "metric": "tau_phys_s",
+              "requested_model_type": "linear",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "neutral_atom",
+                "superconducting",
+                "trapped_ion"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": -5.984093856336815
+          },
+          "constant": {
+            "status": "ok",
+            "cv_mean_nll": -13.733047548426171,
+            "cv_n_splits": 8,
+            "aicc": -368.0924077837031,
+            "fit_model_type": "constant",
+            "selected_score": -13.733047548426171
+          }
+        },
+        "selected": {
+          "candidate": "log_linear",
+          "selected_score": -16.850937264039413,
+          "fit_model_type": "log_linear"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "log_linear": 0.9999991917708837,
+            "constant": 4.1068315458903923e-07,
+            "linear": 3.9754596178364965e-07
+          }
+        }
+      },
+      "auto_selected_from": [
+        "log_linear",
+        "linear",
+        "constant"
+      ],
+      "auto_selected_candidate": "log_linear",
+      "prior_source": "none"
+    }
+  },
+  "N_phys": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "N_phys",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "constant",
+          "weight": 0.9999986336503168,
+          "fit": {
+            "model_type": "constant",
+            "params_mean": [
+              859.3474932000184
+            ],
+            "params_cov": [
+              [
+                1040152.3655105253
+              ]
+            ],
+            "sigma": 1019.8786033202801,
+            "meta": {
+              "name": "N_phys"
+            }
+          }
+        },
+        {
+          "candidate": "linear",
+          "weight": 6.82564988355067e-07,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              -464430.1980921613,
+              230.34135920075013
+            ],
+            "params_cov": [
+              [
+                5758696078.366148,
+                -2850829.861455783
+              ],
+              [
+                -2850829.8614551416,
+                1411.3019116118335
+              ]
+            ],
+            "sigma": 506.81056726408417,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "N_phys"
+            }
+          }
+        },
+        {
+          "candidate": "log_linear",
+          "weight": 6.83784694817549e-07,
+          "fit": {
+            "model_type": "log_linear",
+            "params_mean": [
+              -385.71166527335316,
+              0.19392315346508288
+            ],
+            "params_cov": [
+              [
+                1176.9523144123868,
+                -0.5826476615147105
+              ],
+              [
+                -0.5826476615146122,
+                0.0002884401980025282
+              ]
+            ],
+            "sigma": 0.30478817781097306,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": true,
+              "name": "N_phys"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "N_phys",
+        "candidates": [
+          "log_linear",
+          "linear",
+          "constant"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "log_linear": {
+            "status": "ok",
+            "cv_mean_nll": 17.752905207051278,
+            "cv_n_splits": 8,
+            "aicc": 205.70591517921414,
+            "fit_model_type": "log_linear",
+            "prior_meta": {
+              "analogue_class": "quantum_platform_progress",
+              "metric": "N_phys",
+              "requested_model_type": "log_linear",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "neutral_atom",
+                "superconducting",
+                "trapped_ion"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 17.752905207051278
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": 14.393918290563686,
+            "cv_n_splits": 8,
+            "aicc": 6000160.71430715,
+            "fit_model_type": "linear",
+            "prior_meta": {
+              "analogue_class": "quantum_platform_progress",
+              "metric": "N_phys",
+              "requested_model_type": "linear",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "neutral_atom",
+                "superconducting",
+                "trapped_ion"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 14.393918290563686
+          },
+          "constant": {
+            "status": "ok",
+            "cv_mean_nll": 11.652057720176694,
+            "cv_n_splits": 8,
+            "aicc": 221.20581281723022,
+            "fit_model_type": "constant",
+            "selected_score": 11.652057720176694
+          }
+        },
+        "selected": {
+          "candidate": "constant",
+          "selected_score": 11.652057720176694,
+          "fit_model_type": "constant"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "constant": 0.9999986336503168,
+            "linear": 6.82564988355067e-07,
+            "log_linear": 6.83784694817549e-07
+          }
+        }
+      },
+      "auto_selected_from": [
+        "log_linear",
+        "linear",
+        "constant"
+      ],
+      "auto_selected_candidate": "constant",
+      "prior_source": "none"
+    }
+  },
+  "annual_cost_usd": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "annual_cost_usd",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "log_linear",
+          "weight": 0.99999893620303,
+          "fit": {
+            "model_type": "log_linear",
+            "params_mean": [
+              -182.24873185395327,
+              0.09770168590154797
+            ],
+            "params_cov": [
+              [
+                166.12555836908632,
+                -0.08224009326151058
+              ],
+              [
+                -0.08224009326150429,
+                4.071292072852937e-05
+              ]
+            ],
+            "sigma": 0.08708233651742087,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": true,
+              "name": "annual_cost_usd"
+            }
+          }
+        },
+        {
+          "candidate": "linear",
+          "weight": 1.138448878279231e-07,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              -763321986.834136,
+              379815.1922346592
+            ],
+            "params_cov": [
+              [
+                2519260684853279.0,
+                -1247154475845.656
+              ],
+              [
+                -1247154475845.7412,
+                617403206.0582675
+              ]
+            ],
+            "sigma": 335227.80103111936,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "annual_cost_usd"
+            }
+          }
+        },
+        {
+          "candidate": "constant",
+          "weight": 9.499520820214118e-07,
+          "fit": {
+            "model_type": "constant",
+            "params_mean": [
+              3904701.3499701
+            ],
+            "params_cov": [
+              [
+                2247553571683.195
+              ]
+            ],
+            "sigma": 1499184.3021067139,
+            "meta": {
+              "name": "annual_cost_usd"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "annual_cost_usd",
+        "candidates": [
+          "log_linear",
+          "linear",
+          "constant"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "log_linear": {
+            "status": "ok",
+            "cv_mean_nll": 13.45666868860791,
+            "cv_n_splits": 8,
+            "aicc": 362.0475126219604,
+            "fit_model_type": "log_linear",
+            "prior_meta": {
+              "analogue_class": "quantum_platform_progress",
+              "metric": "annual_cost_usd",
+              "requested_model_type": "log_linear",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "neutral_atom",
+                "superconducting",
+                "trapped_ion"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 13.45666868860791
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": 14.291116379199938,
+            "cv_n_splits": 8,
+            "aicc": 369.68871365173254,
+            "fit_model_type": "linear",
+            "prior_meta": {
+              "analogue_class": "quantum_platform_progress",
+              "metric": "annual_cost_usd",
+              "requested_model_type": "linear",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "neutral_atom",
+                "superconducting",
+                "trapped_ion"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 14.291116379199938
+          },
+          "constant": {
+            "status": "ok",
+            "cv_mean_nll": 16.833682238020398,
+            "cv_n_splits": 8,
+            "aicc": 410.8236265720072,
+            "fit_model_type": "constant",
+            "selected_score": 16.833682238020398
+          }
+        },
+        "selected": {
+          "candidate": "log_linear",
+          "selected_score": 13.45666868860791,
+          "fit_model_type": "log_linear"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "log_linear": 0.99999893620303,
+            "linear": 1.138448878279231e-07,
+            "constant": 9.499520820214118e-07
+          }
+        }
+      },
+      "auto_selected_from": [
+        "log_linear",
+        "linear",
+        "constant"
+      ],
+      "auto_selected_candidate": "log_linear",
+      "prior_source": "none"
+    }
+  }
+}

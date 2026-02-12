@@ -1,0 +1,693 @@
+{
+  "capex_per_tpy": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "capex_per_tpy",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "two_factor_learning",
+          "weight": 0.9999700378189025,
+          "fit": {
+            "model_type": "two_factor_learning",
+            "params_mean": [
+              6.726267954959354,
+              -0.098237416830266,
+              -0.0003826238959613578
+            ],
+            "params_cov": [
+              [
+                0.0013103908775342042,
+                -0.0003425289124529999,
+                7.479265067940257e-05
+              ],
+              [
+                -0.0003425289124530027,
+                9.336210105541663e-05,
+                -2.0386011748062874e-05
+              ],
+              [
+                7.479265067940391e-05,
+                -2.0386011748063068e-05,
+                6.689547049651005e-06
+              ]
+            ],
+            "sigma": 0.030218834215466187,
+            "meta": {
+              "value_col": "value",
+              "cum_col": "cum_output",
+              "time_col": "year",
+              "t0": 2018.0,
+              "name": "capex_per_tpy"
+            }
+          }
+        },
+        {
+          "candidate": "learning_curve",
+          "weight": 2.9949047035757983e-05,
+          "fit": {
+            "model_type": "learning_curve",
+            "params_mean": [
+              6.765028009972552,
+              -0.10772551211355993
+            ],
+            "params_cov": [
+              [
+                0.00046682084404914975,
+                -0.00011280737097486577
+              ],
+              [
+                -0.00011280737097486575,
+                3.079784737510519e-05
+              ]
+            ],
+            "sigma": 0.030218834215466187,
+            "meta": {
+              "value_col": "value",
+              "cum_col": "cum_output",
+              "name": "capex_per_tpy"
+            }
+          }
+        },
+        {
+          "candidate": "log_linear",
+          "weight": 3.924725153057252e-09,
+          "fit": {
+            "model_type": "log_linear",
+            "params_mean": [
+              51.926459731222224,
+              -0.02257694366078728
+            ],
+            "params_cov": [
+              [
+                50.435238447158866,
+                -0.024992537765999204
+              ],
+              [
+                -0.02499253776600725,
+                1.2384826714821905e-05
+              ]
+            ],
+            "sigma": 0.08070032010958866,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": true,
+              "name": "capex_per_tpy"
+            }
+          }
+        },
+        {
+          "candidate": "linear",
+          "weight": 9.209336581205573e-09,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              29109.739559656235,
+              -14.13398363953219
+            ],
+            "params_cov": [
+              [
+                37315629.860260434,
+                -18491.283421262444
+              ],
+              [
+                -18491.283421261018,
+                9.163173202317587
+              ]
+            ],
+            "sigma": 61.172216479025614,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "capex_per_tpy"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "capex_per_tpy",
+        "candidates": [
+          "two_factor_learning",
+          "learning_curve",
+          "log_linear",
+          "linear"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "two_factor_learning": {
+            "status": "ok",
+            "cv_mean_nll": 3.8152143815850885,
+            "cv_n_splits": 12,
+            "aicc": 140.08691362816035,
+            "fit_model_type": "two_factor_learning",
+            "prior_meta": {
+              "analogue_class": "ccs_capture_capex",
+              "metric": "capex_per_tpy",
+              "requested_model_type": "two_factor_learning",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "Amine_postcomb",
+                "Calcium_looping",
+                "Oxyfuel"
+              ],
+              "status": "ok",
+              "coef_dim": 3
+            },
+            "selected_score": 3.8152143815850885
+          },
+          "learning_curve": {
+            "status": "ok",
+            "cv_mean_nll": 3.8323598612012355,
+            "cv_n_splits": 12,
+            "aicc": 138.71581599311696,
+            "fit_model_type": "learning_curve",
+            "prior_meta": {
+              "analogue_class": "ccs_capture_capex",
+              "metric": "capex_per_tpy",
+              "requested_model_type": "learning_curve",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "Amine_postcomb",
+                "Calcium_looping",
+                "Oxyfuel"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 3.8323598612012355
+          },
+          "log_linear": {
+            "status": "ok",
+            "cv_mean_nll": 5.000582401772898,
+            "cv_n_splits": 12,
+            "aicc": 184.99614975545663,
+            "fit_model_type": "log_linear",
+            "prior_meta": {
+              "analogue_class": "ccs_capture_capex",
+              "metric": "capex_per_tpy",
+              "requested_model_type": "log_linear",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "Amine_postcomb",
+                "Calcium_looping",
+                "Oxyfuel"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 5.000582401772898
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": 5.859933521678234,
+            "cv_n_splits": 12,
+            "aicc": 193.96053520135337,
+            "fit_model_type": "linear",
+            "prior_meta": {
+              "analogue_class": "ccs_capture_capex",
+              "metric": "capex_per_tpy",
+              "requested_model_type": "linear",
+              "n_analogues_used": 3,
+              "analogue_ids": [
+                "Amine_postcomb",
+                "Calcium_looping",
+                "Oxyfuel"
+              ],
+              "status": "ok",
+              "coef_dim": 2
+            },
+            "selected_score": 5.859933521678234
+          }
+        },
+        "selected": {
+          "candidate": "two_factor_learning",
+          "selected_score": 3.8152143815850885,
+          "fit_model_type": "two_factor_learning"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "two_factor_learning": 0.9999700378189025,
+            "learning_curve": 2.9949047035757983e-05,
+            "log_linear": 3.924725153057252e-09,
+            "linear": 9.209336581205573e-09
+          }
+        }
+      },
+      "auto_selected_from": [
+        "two_factor_learning",
+        "learning_curve",
+        "log_linear",
+        "linear"
+      ],
+      "auto_selected_candidate": "two_factor_learning",
+      "prior_source": "none"
+    }
+  },
+  "electricity_kWh_per_t": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "electricity_kWh_per_t",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "log_linear",
+          "weight": 0.9999919333229882,
+          "fit": {
+            "model_type": "log_linear",
+            "params_mean": [
+              26.67475075323851,
+              -0.010888038654418309
+            ],
+            "params_cov": [
+              [
+                1.509520646022506,
+                -0.0007480236619448042
+              ],
+              [
+                -0.0007480236619447593,
+                3.706757492293988e-07
+              ]
+            ],
+            "sigma": 0.012297792886788141,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": true,
+              "name": "electricity_kWh_per_t"
+            }
+          }
+        },
+        {
+          "candidate": "linear",
+          "weight": 7.7068310511847e-06,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              2531.9999285502186,
+              -1.1999999645934476
+            ],
+            "params_cov": [
+              [
+                18325.565490982648,
+                -9.080999747763501
+              ],
+              [
+                -9.080999747762958,
+                0.004499999875007428
+              ]
+            ],
+            "sigma": 1.354990774876346,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "electricity_kWh_per_t"
+            }
+          }
+        },
+        {
+          "candidate": "logistic",
+          "weight": 9.68007259836647e-08,
+          "fit": {
+            "model_type": "logistic",
+            "params_mean": [
+              30.000000000114547,
+              190.94389268477684,
+              -0.029919449628237303,
+              2017.9399165529223
+            ],
+            "params_cov": [
+              [
+                123.87512963775578,
+                -123.8751154993357,
+                -0.046351908663827254,
+                -0.000401111891269156
+              ],
+              [
+                -123.8751154993357,
+                124.7643268351581,
+                0.04651797322664046,
+                -0.37089969252618
+              ],
+              [
+                -0.046351908663827254,
+                0.04651797322664046,
+                1.737522099756546e-05,
+                -6.919351670527056e-05
+              ],
+              [
+                -0.0004011118912691745,
+                -0.37089969252618,
+                -6.919351670527056e-05,
+                0.15504212664511538
+              ]
+            ],
+            "sigma": 0.009247423403992228,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "name": "electricity_kWh_per_t"
+            }
+          }
+        },
+        {
+          "candidate": "constant",
+          "weight": 2.6304523466922436e-07,
+          "fit": {
+            "model_type": "constant",
+            "params_mean": [
+              110.39999999999999
+            ],
+            "params_cov": [
+              [
+                36.720000000000006
+              ]
+            ],
+            "sigma": 6.059702963017247,
+            "meta": {
+              "name": "electricity_kWh_per_t"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "electricity_kWh_per_t",
+        "candidates": [
+          "logistic",
+          "log_linear",
+          "linear",
+          "constant"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "logistic": {
+            "status": "ok",
+            "cv_mean_nll": 2.163083774592317,
+            "cv_n_splits": 12,
+            "aicc": -99.53749520060869,
+            "fit_model_type": "logistic",
+            "selected_score": 2.163083774592317
+          },
+          "log_linear": {
+            "status": "ok",
+            "cv_mean_nll": 0.6593704467725381,
+            "cv_n_splits": 12,
+            "aicc": 49.61841839693209,
+            "fit_model_type": "log_linear",
+            "selected_score": 0.6593704467725381
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": 0.7030817942984999,
+            "cv_n_splits": 12,
+            "aicc": 49.41908194248407,
+            "fit_model_type": "linear",
+            "selected_score": 0.7030817942984999
+          },
+          "constant": {
+            "status": "ok",
+            "cv_mean_nll": 3.863122388553565,
+            "cv_n_splits": 12,
+            "aicc": 113.35751960389065,
+            "fit_model_type": "constant",
+            "selected_score": 3.863122388553565
+          }
+        },
+        "selected": {
+          "candidate": "log_linear",
+          "selected_score": 0.6593704467725381,
+          "fit_model_type": "log_linear"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "log_linear": 0.9999919333229882,
+            "linear": 7.7068310511847e-06,
+            "logistic": 9.68007259836647e-08,
+            "constant": 2.6304523466922436e-07
+          }
+        }
+      },
+      "auto_selected_from": [
+        "logistic",
+        "log_linear",
+        "linear",
+        "constant"
+      ],
+      "auto_selected_candidate": "log_linear",
+      "prior_source": "none"
+    }
+  },
+  "heat_GJ_per_t": {
+    "model_type": "ensemble",
+    "params_mean": [
+      0.0
+    ],
+    "params_cov": [
+      [
+        0.0
+      ]
+    ],
+    "sigma": 0.0,
+    "meta": {
+      "name": "heat_GJ_per_t",
+      "ensemble_method": "stacking",
+      "ensemble_components": [
+        {
+          "candidate": "log_linear",
+          "weight": 0.7077370631780174,
+          "fit": {
+            "model_type": "log_linear",
+            "params_mean": [
+              17.439437569171808,
+              -0.007986017631281556
+            ],
+            "params_cov": [
+              [
+                0.8118711174988557,
+                -0.00040231235520952265
+              ],
+              [
+                -0.0004023123552094985,
+                1.993619203218972e-07
+              ]
+            ],
+            "sigma": 0.009018850578129952,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": true,
+              "name": "heat_GJ_per_t"
+            }
+          }
+        },
+        {
+          "candidate": "linear",
+          "weight": 4.077573872060221e-06,
+          "fit": {
+            "model_type": "linear",
+            "params_mean": [
+              64.2999981757706,
+              -0.029999999095970415
+            ],
+            "params_cov": [
+              [
+                11.453478431864157,
+                -0.0056756248423521895
+              ],
+              [
+                -0.0056756248423518495,
+                2.812499921879643e-06
+              ]
+            ],
+            "sigma": 0.03387476937190865,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "log_y": false,
+              "name": "heat_GJ_per_t"
+            }
+          }
+        },
+        {
+          "candidate": "logistic",
+          "weight": 0.29225885868985474,
+          "fit": {
+            "model_type": "logistic",
+            "params_mean": [
+              1.5167749299028164,
+              5.999999971439551,
+              -0.026835356366026207,
+              2018.0538442943066
+            ],
+            "params_cov": [
+              [
+                0.09678647042896268,
+                -0.0962311146951199,
+                -0.0011613033134563863,
+                -0.009263916410070535
+              ],
+              [
+                -0.0962311146951199,
+                0.09623114633436927,
+                0.0011579669515754615,
+                -8.465609111828998e-06
+              ],
+              [
+                -0.0011613033134563863,
+                0.0011579669515754613,
+                1.3954143338594494e-05,
+                5.560632527741709e-05
+              ],
+              [
+                -0.009263916410070537,
+                -8.465609111825319e-06,
+                5.560632527741713e-05,
+                0.1548078590398672
+              ]
+            ],
+            "sigma": 0.000186085845283668,
+            "meta": {
+              "value_col": "value",
+              "x_col": "year",
+              "name": "heat_GJ_per_t"
+            }
+          }
+        },
+        {
+          "candidate": "constant",
+          "weight": 5.582555775600756e-10,
+          "fit": {
+            "model_type": "constant",
+            "params_mean": [
+              3.7600000000000002
+            ],
+            "params_cov": [
+              [
+                0.02295
+              ]
+            ],
+            "sigma": 0.15149257407543118,
+            "meta": {
+              "name": "heat_GJ_per_t"
+            }
+          }
+        }
+      ],
+      "ensemble_strategy": "stacking",
+      "model_selection": {
+        "metric": "heat_GJ_per_t",
+        "candidates": [
+          "logistic",
+          "log_linear",
+          "linear",
+          "constant"
+        ],
+        "auto_strategy": "stacking",
+        "scoring": {
+          "method": "rolling_origin_cv_nll",
+          "min_train": 5,
+          "fallback": "AICc"
+        },
+        "candidate_scores": {
+          "logistic": {
+            "status": "ok",
+            "cv_mean_nll": -2.7843719954714423,
+            "cv_n_splits": 12,
+            "aicc": -232.33782795252085,
+            "fit_model_type": "logistic",
+            "selected_score": -2.7843719954714423
+          },
+          "log_linear": {
+            "status": "ok",
+            "cv_mean_nll": -3.021589706191588,
+            "cv_n_splits": 12,
+            "aicc": -75.89562237865864,
+            "fit_model_type": "log_linear",
+            "selected_score": -3.021589706191588
+          },
+          "linear": {
+            "status": "ok",
+            "cv_mean_nll": -2.9857976598150375,
+            "cv_n_splits": 12,
+            "aicc": -76.00281949738975,
+            "fit_model_type": "linear",
+            "selected_score": -2.9857976598150375
+          },
+          "constant": {
+            "status": "ok",
+            "cv_mean_nll": 0.17424293443963215,
+            "cv_n_splits": 12,
+            "aicc": -12.06438183598318,
+            "fit_model_type": "constant",
+            "selected_score": 0.17424293443963215
+          }
+        },
+        "selected": {
+          "candidate": "log_linear",
+          "selected_score": -3.021589706191588,
+          "fit_model_type": "log_linear"
+        },
+        "ensemble": {
+          "method": "stacking",
+          "entropy_reg": 0.0,
+          "top_k": 5,
+          "min_weight": 0.0,
+          "weights": {
+            "log_linear": 0.7077370631780174,
+            "linear": 4.077573872060221e-06,
+            "logistic": 0.29225885868985474,
+            "constant": 5.582555775600756e-10
+          }
+        }
+      },
+      "auto_selected_from": [
+        "logistic",
+        "log_linear",
+        "linear",
+        "constant"
+      ],
+      "auto_selected_candidate": "log_linear",
+      "prior_source": "none"
+    }
+  }
+}

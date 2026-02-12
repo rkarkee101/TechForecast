@@ -1,0 +1,2 @@
+[console_scripts]
+techforecast = techforecast.cli:main
